@@ -33,9 +33,26 @@ This message type should do nothing but inform the server that it received this 
 ```
 1. **room**: _integer_ - the room id which has a new message
 2. **member**: _integer_ - the member which posted the message
-3. **message**: _integer_ - the new message id in that room - **deprecated**
+3. **message**: _integer_ - the new message id in that room - **deprecated?**
 
 ### Type 2: Update
+```json
+{
+  "type": 2,
+  "payload": {
+    "packageVersion": 50,
+    "sdkVersion": 14,
+    "releaseDate": "21.12.1970",
+    "lowestVersion": 1
+  }
+}
+```
+1. **packageVersion**: _integer_ - the version of the newest apk
+2. **sdkVersion**: _integer_ - the sdk version of the newest apk
+3. **releaseDate**: _integer_ - the date it was released
+4. **lowestVersion**: _integer_ - lowest version which is allowed to use the api. Apps using a version below this should be blocked from accessing any apis. This is meant as emergency block if someday we want to force the users to update to a version.
+
+
 ### Type 3: Alamierung
 
 
