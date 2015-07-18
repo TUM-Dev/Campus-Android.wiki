@@ -3,6 +3,7 @@
 ```json
 {
   "type": 1,
+  "notification": 0,
   "payload": {
     "room": 1,
     "member": 1,
@@ -15,6 +16,7 @@
    * 1 - Chat message
    * 2 - Update
    * 3 - Alert
+3. **notification**: _integer_ - notification id on the server
 2. **payload**: _string_ - contains a json formatted string which contains the data. This string should be parsed by the client library. The total limit of a GCM message is currently 4kBs.
 
 ### Type 0: Do nothing
@@ -24,6 +26,7 @@ This message type should do nothing but inform the server that it received this 
 ```json
 {
   "type": 1,
+  "notification": 0,
   "payload": {
     "room": 1,
     "member": 1,
@@ -39,6 +42,7 @@ This message type should do nothing but inform the server that it received this 
 ```json
 {
   "type": 2,
+  "notification": 0,
   "payload": {
     "packageVersion": 50,
     "sdkVersion": 14,
@@ -57,6 +61,7 @@ This message type should do nothing but inform the server that it received this 
 ```json
 {
   "type": 3,
+  "notification": 0,
   "payload": {
     "title": "Alarm Alarm",
     "text": "Bla Bla Bla",
