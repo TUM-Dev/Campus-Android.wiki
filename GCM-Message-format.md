@@ -49,10 +49,28 @@ This message type should do nothing but inform the server that it received this 
 ```
 1. **packageVersion**: _integer_ - the version of the newest apk
 2. **sdkVersion**: _integer_ - the sdk version of the newest apk
-3. **releaseDate**: _integer_ - the date it was released
+3. **releaseDate**: _integer_ - the date the version was released
 4. **lowestVersion**: _integer_ - lowest version which is allowed to use the api. Apps using a version below this should be blocked from accessing any apis. This is meant as emergency block if someday we want to force the users to update to a version.
 
 
 ### Type 3: Alamierung
+```json
+{
+  "type": 3,
+  "payload": {
+    "title": "Alarm Alarm",
+    "text": "Bla Bla Bla",
+    "signature": "RSA Signature",
+    "sound": false,
+    "fake": false
+  }
+}
+```
+1. **title**: _string_ - warning title to show in notification
+2. **text**: _string_ - information text to display when notification gets clicked
+3. **signature**: _string_ - RSA Signature of title+text
+4. **sound**: _boolean_ - play some sort of sound if true (e.g.: beeping)
+5. **fake**: _boolean_ - don't show any notification or similar, just report to the server
+
 
 
