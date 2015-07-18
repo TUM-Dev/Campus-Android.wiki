@@ -33,7 +33,7 @@ This message type should do nothing but inform the server that it received this 
 ```
 1. **room**: _integer_ - the room id which has a new message
 2. **member**: _integer_ - the member which posted the message
-3. **message**: _integer_ - the new message id in that room - **deprecated?**
+3. **message**: _integer_ - only used when a message gets *updated* - otherwise null
 
 ### Type 2: Update
 ```json
