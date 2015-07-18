@@ -14,7 +14,7 @@
    * 0 - do nothing
    * 1 - Chat message
    * 2 - Update
-   * 3 - Alamierung
+   * 3 - Alert
 2. **payload**: _string_ - contains a json formatted string which contains the data. This string should be parsed by the client library. The total limit of a GCM message is currently 4kBs.
 
 ### Type 0: Do nothing
@@ -53,7 +53,7 @@ This message type should do nothing but inform the server that it received this 
 4. **lowestVersion**: _integer_ - lowest version which is allowed to use the api. Apps using a version below this should be blocked from accessing any apis. This is meant as emergency block if someday we want to force the users to update to a version.
 
 
-### Type 3: Alamierung
+### Type 3: Alert
 ```json
 {
   "type": 3,
