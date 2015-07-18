@@ -27,7 +27,7 @@ This message type should do nothing but inform the server that it received this 
   "payload": {
     "room": 1,
     "member": 1,
-    "message": null
+    "message": -1
   }
 }
 ```
