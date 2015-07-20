@@ -66,16 +66,14 @@ This message type should do nothing but inform the server that it received this 
     "title": "Alarm Alarm",
     "text": "Bla Bla Bla",
     "signature": "RSA Signature",
-    "sound": false,
-    "fake": false
+    "silent": false
   }
 }
 ```
 1. **title**: _string_ - warning title to show in notification
 2. **text**: _string_ - information text to display when notification gets clicked
 3. **signature**: _string_ - RSA Signature of title+text
-4. **sound**: _boolean_ - play some sort of sound if true (e.g.: beeping)
-5. **fake**: _boolean_ - don't show any notification or similar, just report to the server
+4. **silent**: _boolean_ - play some sort of sound if false (e.g.: beeping)
 
 
 
