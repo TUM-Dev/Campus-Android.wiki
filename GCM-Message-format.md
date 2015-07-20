@@ -63,9 +63,6 @@ This message type should do nothing but inform the server that it received this 
   "type": 3,
   "notification": 0,
   "payload": {
-    "title": "Alarm Alarm",
-    "text": "Bla Bla Bla",
-    "signature": "RSA Signature",
     "silent": false
   }
 }
