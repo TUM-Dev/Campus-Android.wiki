@@ -16,7 +16,7 @@
    * 1 - Chat message
    * 2 - Update
    * 3 - Alert
-2. **notification**: _integer_ - notification id on the server
+2. **notification**: _integer_ - notification id on the server (PK)
 3. **payload**: _string_ - contains a json formatted string which contains the data. This string should be parsed by the client library. The total limit of a GCM message is currently 4kBs.
 
 ### Type 0: Do nothing
