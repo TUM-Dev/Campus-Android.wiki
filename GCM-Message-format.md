@@ -1,3 +1,7 @@
+This page describes the payload of a message received via GCM. The whole object is the payload of the GCM Message - do not confuse the payload of the message with the payload of the GCM message, these are two different things. Structure is as follows:
+
+GCM Message -> GCM Payload -> TCA Message -> TCA Payload
+
 ## General layout
 
 ```json
