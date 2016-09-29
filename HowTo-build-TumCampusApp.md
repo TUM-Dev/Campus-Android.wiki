@@ -28,59 +28,27 @@ There are several different tools available for building TumCampusApp. You only 
 - Select the root directoy of the TumCampusApp repository and click "OK".
 - To enable Git integration, add a Git root, by selecting "Add Root" in the Android Studio popup
 
-### Building on the command-line with gradle
-- You can either use the version of gradle that is installed on your system or the wrapper script `gradlew` in the project's repository. It is recommended to use the wrapper script because it will always use a version of gradle that is compatible with the project setup and it will update itself automatically if necessary.
-- If you use the version of gradle that is installed on your system, make sure to use the latest version of gradle.
-- You may need to set ANDROID_HOME to point to your Android SDK before running Gradle
+### Building on the command-line with gradle (e.g. for a build server)
+This is the way, we configured our [build server](https://build.wdkk.de).
+
+You probably need a JDK, `openjdk-8-jdk` seems to work great.
+Download and extract the latest android-sdk to `/opt`, e.g.:
+```bash
+cd /opt
+wget dl.google.com/android/android-sdk_r24.4.1-linux.tgz
+tar -xf android-sdk_r24.4.1-linux.tgz
 ```
-export ANDROID_HOME=/Users/username/development/android/sdk
-gradle foo
+Give the user / group (jenkins in our setup) you want to build things with correct permissions for the sdk
+```bash
+chgrp -R jenkins /opt/android-sdk-linux
+chmod g+w /opt/android-sdk-linux
 ```
-
-- The wrapper script can be found in the project's root folder. On Windows, you should use `gradlew.bat`, on all other operating system you should `gradlew`. You can execute the usual gradle commands by replacing the `gradle` command with `./gradlew`. For example  
-
-		gradle assembleDebug
-becomes 
-
-		./gradlew assembleDebug
-
-- Gradle will download the project's dependencies automatically when building the project.
-
-#### Useful commands for building with gradle
-
-Build debug APK:
-
-	gradle assembleDebug
-	
-Install debug APK on device:
-	
-	gradle installDebug			
-	
-Print a list of all available commands:
-	
-	gradle tasks
-	
-More commands can be found in the [Gradle Plugin User Guide](http://tools.android.com/tech-docs/new-build-system/user-guide)
-
-### Building a release APK with gradle
-
-- If you want the release APK to be signed by gradle automatically, you have to edit `gradle.properties` in the root of the project's directory.
-- Add the following lines to the `gradle.properties` and replace the value to the right of the `=` with information about your keystore:
-
-		releaseStoreFile=keystore
-		releaseStorePassword=password
-		releaseKeyAlias=alias
-		releaseKeyPassword=password
-
-Please do not commit this file.
-		
-#### Useful commands for building release versions with gradle
-
-Build release APK:
-
-	gradle assembleRelease
-	
-Install release APK on device:
-	
-	gradle installRelease
-	
+Now add the SDK to your PATH
+```bash
+echo '
+#export the location of the android sdk
+export ANDROID_HOME="/opt/android-sdk-linux"
+export PATH="$PATH:$ANDROID_HOME/tools:$ANDROID_HOME/platform-tools"
+' > /etc/profile.d/android.sh
+```
+Now the user jenkins should be able to build the project and update the SDK automatically. However, if you get license warnings and aborted builds, you might need to update your `$ANDROID_HOME/licenses/android-sdk-license` (see [Googles documentation](https://sites.google.com/a/android.com/tools/tech-docs/new-build-system/license))
