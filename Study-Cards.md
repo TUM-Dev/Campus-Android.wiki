@@ -1,0 +1,29 @@
+
+
+# Mockups
+Here are some first paper mockups - this comment will be updated
+## Management
+### Management of Cards
+Overview |  Search
+:-:|:-:
+Overview of boxes and actual queue. The user has to possibility to create a new card, see the statistics, search/filter the cards, see/edit a card, add/delete cards to/from own selection and to start a new quiz |  Search in all cards, filtering is possible here as well
+![overview](https://user-images.githubusercontent.com/7165020/27695728-09adcf34-5cf0-11e7-86dc-fbacbda6c511.png) | ![search](https://user-images.githubusercontent.com/7165020/27695727-09a91c00-5cf0-11e7-8955-f8312c670a4a.png)
+
+Delete | Add
+:-:|:-:
+delete from the user card set (single or multiple) |  add to the user card set (single or multiple)
+![delete](https://user-images.githubusercontent.com/7165020/27695730-09b6028a-5cf0-11e7-86a8-61e5abf681c1.png) | ![add](https://user-images.githubusercontent.com/7165020/27695729-09af2fdc-5cf0-11e7-927c-bb2dbdd63c80.png)
+
+### Filtering of cards
+Dialog which is opened when the user presses on one of the filter buttons in the management screens.
+
+Box | Lecture | General
+:-:|:-:|:-:
+Filter by all cards, all boxes or specific boxes | Filter by all lectures, all lectures or specific lectures | Filter by actual queue, min rating and tags
+![filter_box](https://user-images.githubusercontent.com/7165020/27697068-89e3c23c-5cf3-11e7-9ccf-ab9981a8aab9.png) | ![filter_lecture](https://user-images.githubusercontent.com/7165020/27697070-89e51c68-5cf3-11e7-884b-2933c1443817.png) | ![filter_general](https://user-images.githubusercontent.com/7165020/27697069-89e40c2e-5cf3-11e7-9bca-c6a8d5b7fd16.png)
+
+### Add / Edit card
+**TODO**
+
+## Quiz
+**TODO**
