@@ -1,9 +1,35 @@
+# Study Cards Concept - [issue 457](https://github.com/TCA-Team/TumCampusApp/issues/457)
 
+## [Database Model](https://www.draw.io/?title=Untitled%20Diagram.html#Uhttps%3A%2F%2Fdrive.google.com%2Fuc%3Fid%3D0B0SHe_M2hgsaZE5TaDJuaWQ1cms%26export%3Ddownload)
+[![model](https://user-images.githubusercontent.com/7165020/27472995-c6bbd6b8-57fd-11e7-87a1-2dda88dbe492.png
+)](https://www.draw.io/?title=Untitled%20Diagram.html#Uhttps%3A%2F%2Fdrive.google.com%2Fuc%3Fid%3D0B0SHe_M2hgsaZE5TaDJuaWQ1cms%26export%3Ddownload
+)
 
-# Mockups
+this model is a superset of the features which are going to be implemented with this task.
+
+### The model supports
+- the [flashcard system](https://en.wikipedia.org/wiki/Flashcard)
+- different card types
+- cards where question and answer can be shifted (for bi-directional learning e.g. with vocabolary)
+- proper card management (every card has a associated lecture and a set of tags)
+- the user can configure the duration when a card will return (dependend on the bag the card is in)
+- tracking of the users answers
+- a user can only edit his own cards, but can comment on all cards -> may the creator improves the card then
+
+### Steps
+#### simple study cards (_this issue_)
+- study cards with type normal
+- tags
+- default bags
+#### further features
+- comments
+- history
+- other study card types
+---
+## UI Mockups
 Here are some first paper mockups - this comment will be updated
-## Management
-### Management of Cards
+### Management
+#### Management of Cards
 Overview |  Search
 :-:|:-:
 Overview of boxes and actual queue. The user has to possibility to create a new card, see the statistics, search/filter the cards, see/edit a card, add/delete cards to/from own selection and to start a new quiz |  Search in all cards, filtering is possible here as well
@@ -14,7 +40,7 @@ Delete | Add
 delete from the user card set (single or multiple) |  add to the user card set (single or multiple)
 ![delete](https://user-images.githubusercontent.com/7165020/27695730-09b6028a-5cf0-11e7-86a8-61e5abf681c1.png) | ![add](https://user-images.githubusercontent.com/7165020/27695729-09af2fdc-5cf0-11e7-927c-bb2dbdd63c80.png)
 
-### Filtering of cards
+#### Filtering of cards
 Dialog which is opened when the user presses on one of the filter buttons in the management screens.
 
 Box | Lecture | General
@@ -22,8 +48,12 @@ Box | Lecture | General
 Filter by all cards, all boxes or specific boxes | Filter by all lectures, all lectures or specific lectures | Filter by actual queue, min rating and tags
 ![filter_box](https://user-images.githubusercontent.com/7165020/27697068-89e3c23c-5cf3-11e7-9ccf-ab9981a8aab9.png) | ![filter_lecture](https://user-images.githubusercontent.com/7165020/27697070-89e51c68-5cf3-11e7-884b-2933c1443817.png) | ![filter_general](https://user-images.githubusercontent.com/7165020/27697069-89e40c2e-5cf3-11e7-9bca-c6a8d5b7fd16.png)
 
-### Add / Edit card
+#### Add / Edit card
 **TODO**
 
-## Quiz
+### Quiz
+**TODO**
+
+---
+## REST Endpoint specification
 **TODO**
