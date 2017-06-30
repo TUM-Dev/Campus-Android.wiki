@@ -12,7 +12,7 @@ this model is a superset of the features which are going to be implemented with 
 - different card types
 - cards where question and answer can be shifted (for bi-directional learning e.g. with vocabolary)
 - proper card management (every card has a associated lecture and a set of tags)
-- the user can configure the duration when a card will return (dependend on the bag the card is in)
+- the user can configure the duration when a card will return (dependend on the box the card is in)
 - tracking of the users answers
 - a user can only edit his own cards, but can comment on all cards -> may the creator improves the card then
 
@@ -20,7 +20,7 @@ this model is a superset of the features which are going to be implemented with 
 #### simple study cards (_this issue_)
 - study cards with type normal
 - tags
-- default bags
+- default boxes
 #### further features
 - comments
 - history
