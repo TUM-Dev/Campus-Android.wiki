@@ -3,8 +3,7 @@ For every lecture attending students can create study cards containing a questio
 After the creation the students can use the cards to learn the content in a quiz style process. First they see the question and can think about it. After they pressed so see the answer they can give feedback whether they knew the answer or not. Furthermore they can give feedback about the content of the card or add a comment.
 
 ## [Database Model](https://www.draw.io/?title=Untitled%20Diagram.html#Uhttps%3A%2F%2Fdrive.google.com%2Fuc%3Fid%3D0B0SHe_M2hgsaZE5TaDJuaWQ1cms%26export%3Ddownload)
-[![model](https://user-images.githubusercontent.com/7165020/27472995-c6bbd6b8-57fd-11e7-87a1-2dda88dbe492.png
-)](https://www.draw.io/?title=Untitled%20Diagram.html#Uhttps%3A%2F%2Fdrive.google.com%2Fuc%3Fid%3D0B0SHe_M2hgsaZE5TaDJuaWQ1cms%26export%3Ddownload
+[![model](https://docs.google.com/uc?id=0B0SHe_M2hgsaSXJvMVZXTXdlQUE)](https://www.draw.io/?title=Untitled%20Diagram.html#Uhttps%3A%2F%2Fdrive.google.com%2Fuc%3Fid%3D0B0SHe_M2hgsaZE5TaDJuaWQ1cms%26export%3Ddownload
 )
 
 this model is a superset of the features which are going to be implemented with this task.
