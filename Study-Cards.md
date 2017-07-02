@@ -45,13 +45,15 @@ Dialog which is opened when the user presses on one of the filter buttons in the
 
 Box | Lecture | General
 :-:|:-:|:-:
-Filter by all cards, all boxes or specific boxes | Filter by all lectures, all lectures or specific lectures | Filter by actual queue, min rating and tags
+Filter by all cards, all boxes or specific boxes | Filter by all lectures, all lectures or specific lectures | Filter by actual queue, min rating and tags, **TODO** _add filter by creator_
 ![filter_box](https://user-images.githubusercontent.com/7165020/27697068-89e3c23c-5cf3-11e7-9ccf-ab9981a8aab9.png) | ![filter_lecture](https://user-images.githubusercontent.com/7165020/27697070-89e51c68-5cf3-11e7-884b-2933c1443817.png) | ![filter_general](https://user-images.githubusercontent.com/7165020/27697069-89e40c2e-5cf3-11e7-9bca-c6a8d5b7fd16.png)
 
 #### Add / Edit / View card
 this screen is more or less the same in all three modi 
 - in view is is not possible to change the card but the creator/owner of this card is shown and comments can be added
 - in add and edit all fields can be changed, depending on the selected card type different setting are shown in the middle of the form
+- **TODO** _mark card as duplicate of another card_
+- **TODO** _edit tags of card_
 
 ![img_20170630_114639](https://user-images.githubusercontent.com/7165020/27731048-d3159550-5d8b-11e7-9918-cef313b3553e.jpg)
 
