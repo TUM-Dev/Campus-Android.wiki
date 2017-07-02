@@ -18,11 +18,12 @@ this model is a superset of the features which are going to be implemented with 
 
 ### Steps
 #### simple study cards (_this issue_)
-- study cards with type normal
+- study cards with type Q|A
 - tags
 - default boxes
 #### further features
-- comments
+- comments/rating
+- duplicates
 - history
 - other study card types
 ---
