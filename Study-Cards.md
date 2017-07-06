@@ -3,7 +3,7 @@ For every lecture attending students can create study cards containing a questio
 After the creation the students can use the cards to learn the content in a quiz style process. First they see the question and can think about it. After they pressed so see the answer they can give feedback whether they knew the answer or not. Furthermore they can give feedback about the content of the card or add a comment.
 
 ## [Database Model](https://drive.google.com/open?id=0B0SHe_M2hgsaVXM5X0h5ZmNjRzQ)
-![model](https://docs.google.com/uc?id=0B0SHe_M2hgsaZm1pRkJGNTI5dXc)
+![model](https://docs.google.com/uc?id=0B0SHe_M2hgsad0J3WkhFQTdINTg)
 
 this model is a superset of the features which are going to be implemented with this task.
 
