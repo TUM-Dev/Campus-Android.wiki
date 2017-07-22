@@ -19,9 +19,10 @@ this model is a superset of the features which are going to be implemented with 
 ### Steps
 #### simple study cards (_this issue_)
 - study cards with type Q|A
-- tags
+- lectures
 - default boxes
 #### further features
+- tags
 - comments/rating
 - duplicates
 - history
