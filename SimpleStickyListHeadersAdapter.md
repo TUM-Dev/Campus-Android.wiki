@@ -1,9 +1,9 @@
-# SimpleStickyListHeadersAdapter
+# Introduction
 [`StickyListHeaders`](https://github.com/emilsjolander/StickyListHeaders) is a library to create `ListView` with headers.
 `SimpleStickyListHeadersAdapter` is created to simplify the usage of this library, which requires the user to implement `StickyListHeadersAdapter`. This abstract class implements some methods required, and the only necessary method for the user to implement is `getView(int position, View convertView, ViewGroup parent)`.
 
-## Usage
-### Model
+# Usage
+## Model
 First, you need to create a model class which implements `SimpleStickyListItem`, an interface provided by this class to callback.
 
 There are 2 methods:
@@ -22,9 +22,9 @@ public String getHeaderId() {
 }
 ```
 
-### Adapter
+## Adapter
 Then you can create an adapter extends `SimpleStickyListHeadersAdapter<T>`.
-Most of the methods required by `StickyListHeadersAdapter` are implemented, except `getView`. This method returns the view for a single item in the list.  Usually a viewHolder class is created to handle this.
+Most of the methods required by `StickyListHeadersAdapter` are implemented, except `getView(int position, View convertView, ViewGroup parent)`. This method returns the view for a single item in the list.  Usually a viewHolder class is created to handle this.
 
 ```java
 @Override
@@ -57,10 +57,10 @@ static class ViewHolder {
 }
 ```
 
-#### Generate Header Title. 
-Sometimes you may want to use String resource to change or modify the content of the header title, which is difficult to do so in a model class. Such a modification can be done by override `genenrateHeaderName` method. 
+### Generate Header Title
+Sometimes you may want to use String resource to change or modify the content of the header title, which is difficult to do so in a model class. Such a modification can be done by override `genenrateHeaderName(T item)` method. 
 
-It is called during `getHeaderView` and originally returns header title itself. So overriding it will modify the title for every item. 
+It is called when generating the header view and originally returns `item.getHeadName()` itself. So overriding it will modify the title for every item. 
 
 ```java
 @Override
