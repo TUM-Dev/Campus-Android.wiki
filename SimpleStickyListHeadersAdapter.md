@@ -1,13 +1,14 @@
 # SimpleStickyListHeadersAdapter
-This class is created to simplify the usage of `StickyListHeaders`, which requires the user to implement `StickyListHeadersAdapter`. This abstract class implements some methods required, and the only necessary method for the user to implement is `getView`.
+[`StickyListHeaders`](https://github.com/emilsjolander/StickyListHeaders) is a library to create `ListView` with headers.
+`SimpleStickyListHeadersAdapter` is created to simplify the usage of this library, which requires the user to implement `StickyListHeadersAdapter`. This abstract class implements some methods required, and the only necessary method for the user to implement is `getView(int position, View convertView, ViewGroup parent)`.
 
 ## Usage
 ### Model
 First, you need to create a model class which implements `SimpleStickyListItem`, an interface provided by this class to callback.
 
 There are 2 methods:
-* `getHeadName` returns the header name of this item for the adapter to display.
-* `getHeaderId` returns a String used to generate header id.
+* `String getHeadName()` returns the header name of this item for the adapter to display.
+* `String getHeaderId()` returns a String used to generate header ID.
 
 ```java
 @Override
