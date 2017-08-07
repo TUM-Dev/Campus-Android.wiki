@@ -126,7 +126,7 @@ This activity shows the search results based on search query or by category
 This displays an activity when clicked from a search result page  
 <img src="https://github.com/shayansiddiqui/images/blob/master/TCA_facilities_FacilityDisplayActivity.png" height="350"> 
 
-4. **FacilityTaggingActivity**
+4. **FacilityTaggingActivity**  
 This Activity is for adding a new facility or opening an existing activity in the edit mode    
 <img src="https://github.com/shayansiddiqui/images/blob/master/TCA_facilities_FacilityTaggingActivity.png" height="350">
 
