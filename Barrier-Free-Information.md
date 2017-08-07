@@ -18,7 +18,7 @@ The objective of this component is to provide barrier free information to the us
 * `BarrierfreeContactAdapter`
 * `BarrierfreeMoreInfoAdapter`
 
-`BarrierfreeContactAdapter` and `BarrierfreeMoreInfoAdapter` are the adapters for the corresponding activities. For facilities, `RoomFinderListAdapter` is used. Both of the three adapters are superclass of [SimpleStickyListHeadersAdapter](https://github.com/TCA-Team/TumCampusApp/wiki/SimpleStickyListHeadersAdapter)
+`BarrierfreeContactAdapter` and `BarrierfreeMoreInfoAdapter` are the adapters for the corresponding activities. For facilities, `RoomFinderListAdapter` is used. Both of the three adapters are subclass of [SimpleStickyListHeadersAdapter](https://github.com/TCA-Team/TumCampusApp/wiki/SimpleStickyListHeadersAdapter)
 
 ## Model
 * `BarrierfreeContact`
