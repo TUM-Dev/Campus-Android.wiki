@@ -1,5 +1,5 @@
 # Contents
-1. [[Introduction|Introduction]]
+1. [[Introduction|Facilities#Introduction]]
 2. Use cases
 3. Database model
 4. REST endpoints
