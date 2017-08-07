@@ -3,7 +3,7 @@
 2. [[Use cases|Facilities#Use cases]]
 3. [[Database model|Facilities#Database model]]
 4. [[REST endpoints|Facilities#REST endpoints]]
-5. [[UI Architecture|Facilities#ui]]
+5. [[UI Architecture|Facilities#user-interface]]
 
 # Introduction
 Users of TCA can tag and search facilities across all the TUM campuses. These facilities can belong to category predefined by the system such as Library, Cafe, Fußball, Table Tennis etc. The marking of a facility is done based on the current location of the user from where he/she is tagging the facility. A map with highest possible scaling is shown for the purpose of marking. After a facility has been added the same can be searched by others. Facility can also be edited and deleted by the user who created it.
@@ -96,7 +96,7 @@ Student searches for cafés and comes across a search result which she finds acc
 ***
 
 
-# [User Interface](#ui)
+# User Interface
 ## Technical Architecture
 Following chart shows the important components of the architecture of the whole application and how they interact.
 ![Architecture](https://github.com/shayansiddiqui/images/blob/master/Tca_facilities_architecture.png)
