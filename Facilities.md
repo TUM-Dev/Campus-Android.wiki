@@ -26,11 +26,77 @@ A student is new to the campus and wants to search all the available Fußball ta
 ## 4: Student Up votes a facility
 Student searches for cafés and comes across a search result which she finds accurate and useful, she taps the up vote button next to it. It will increase the credibility of the facility. However she can downvote if she comes across a facility which appears not to be accurate.
 
-
-
 # Database model
-![Database model](https://drive.google.com/file/d/0BxDFFSUDx9ryWHRoR09YZFh1dU0/view?usp=sharing)
+![Database model](https://github.com/shayansiddiqui/images/blob/master/TCA_facilities_db_model.png)
+
 # REST endpoints
+    1. https://tumcabe.in.tum.de/Api/facility/category
+**Overview** : Gets all the facility categories available in the database.  
+**Method** : GET  
+**Paramaters** : None  
+**Response** : List of categories  
+
+***
+    2. https://tumcabe.in.tum.de/Api/facility/category/{categoryId}
+**Overview** : Gets facilities given a categoryId.  
+**Method** : GET  
+**Paramaters** : categoryId (Integer)  
+**Response** : List of facilities
+
+***
+
+    3. https://tumcabe.in.tum.de/Api/facility/search/{query}
+**Overview** : Matches the given string query with name of all the facilities and returns list of matched facilities.  
+**Method** : GET  
+**Paramaters** : query (String)  
+**Response** : List of facilities
+
+***
+    4. https://tumcabe.in.tum.de/facility/{id}
+**Overview** : Gets a facility given its id.  
+**Method** : GET  
+**Paramaters** : id (Integer)  
+**Response** : facility object
+
+***
+    5. https://tumcabe.in.tum.de/facility/user/
+**Overview** : Gets all the facilities belonging to a member.  
+**Method** : POST  
+**Parameters** : member (Integer)  
+**Response** : list of facilities
+
+***
+    6. https://tumcabe.in.tum.de/facility/delete/{id}
+**Overview** : Deletes a facility given its id.  
+**Method** : POST  
+**Parameters** : id (Integer)  
+**Response** : None
+
+***
+    7. https://tumcabe.in.tum.de/facility/
+**Overview** : Saves a facility.  
+**Method** : POST  
+**Parameters** : id (Integer)[In case of editing], name(String), longitude(Double), latitude(Double), facilityCategoryId(Integer)  
+**Response** : None
+
+***
+    8. https://tumcabe.in.tum.de/facility/map/{longitude}/{latitude}
+**Overview** : Gets a map with marked longitude and latitude.  
+**Method** : GET  
+**Parameters** : longitude (Double), latitude(Double)  
+**Response** : a base64 encoded string of image
+
+***
+
+    8. https://tumcabe.in.tum.de/facility/{id}/votes/
+**Overview** : Saves vote for a facility given its id.  
+**Method** : POST  
+**Parameters** : id(Integer)  
+**Response** : updated facility object
+
+***
+
+
 # UI Architecture
 # Screens
 
