@@ -109,21 +109,25 @@ There are 3 main components
 
 
 ## Activity Flow
-Various activities are part of this feature. Below is the chart of all the activities.
+Various activities are part of this feature. Below is the chart of all the activities  
 ![Activity Flow](https://github.com/shayansiddiqui/images/blob/master/TCA_facilities_activity_flow.png)
 
 ## Screens
 1. **FacilityMainActivity**  
-This activity represents the home screen of facility feature.<img src="https://github.com/shayansiddiqui/images/blob/master/TCA_facilities_FacilityMainActivity.png" height="350">
+This activity represents the home screen of facility feature  
+<img src="https://github.com/shayansiddiqui/images/blob/master/TCA_facilities_FacilityMainActivity.png" height="350">
 
 2. **FacilityActivity**  
-This activity shows the search results based on search query or by category<img src="https://github.com/shayansiddiqui/images/blob/master/TCA_facilities_FacilityActivity1.png" height="350"> 
+This activity shows the search results based on search query or by category  
+<img src="https://github.com/shayansiddiqui/images/blob/master/TCA_facilities_FacilityActivity1.png" height="350"> 
 <img src="https://github.com/shayansiddiqui/images/blob/master/TCA_facilities_FacilityActivity2.png" height="350"> 
 
 3. **FacilityDisplayActivity**  
-This displays an activity when clicked from a search result page<img src="https://github.com/shayansiddiqui/images/blob/master/TCA_facilities_FacilityDisplayActivity.png" height="350"> 
+This displays an activity when clicked from a search result page  
+<img src="https://github.com/shayansiddiqui/images/blob/master/TCA_facilities_FacilityDisplayActivity.png" height="350"> 
 
-4. **FacilityTaggingActivity**  
+4. **FacilityTaggingActivity**
+This Activity is for adding a new facility or opening an existing activity in the edit mode    
 <img src="https://github.com/shayansiddiqui/images/blob/master/TCA_facilities_FacilityTaggingActivity.png" height="350">
 
 
