@@ -12,16 +12,18 @@ Users of TCA can tag and search facilities across all the TUM campuses. These fa
 There is also an option of voting(upvoting or downvoting) facilities which allows the app to filter the search results which have too many downvotes and display the remaining ones sorted by the number of upvotes.
 
 # Use cases
-## Use case 1: Student tags his/her current location
+Following scenarios represent the use cases where this feature will be applicable.
+
+## 1: Student tags his/her current location
 A student visits a facility/location in TUM campus which she finds interesting and thinks it should be shared with other fellow students. She opens the TCA app and goes to the menu option “Facilities” and clicks on the add button. She then selects a category (e.g. Café, Library, Volleyball etc), enters a short name and taps on OK. Her current location will be tagged under that category.
 
-## Use case 2: Student manages his location
+## 2: Student manages his location
 Student opens the "Facilities" from the menu and then clicks on the "My Facilities" tab where she can find all the facilities added by her. She then can change the facility name and its category. Upon clicking the done button the changes are saved. She can also delete the facility on the same screen by clicking on the delete button in the options menu.
 
-## Use case 3: Student searches for a facility
+## 3: Student searches for a facility
 A student is new to the campus and wants to search all the available Fußball table across the campus. She opens the TCA app and goes to the option “Search Facilities” where she selects the category as Fußball and taps on Search. A list of all the available Fußball tables is given to her. She can then tap on any of the search result and locate it on the map.
 
-##Use case 4: Student Up votes a facility
+## 4: Student Up votes a facility
 Student searches for cafés and comes across a search result which she finds accurate and useful, she taps the up vote button next to it. It will increase the credibility of the facility. However she can downvote if she comes across a facility which appears not to be accurate.
 
 
