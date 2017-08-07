@@ -29,6 +29,7 @@ Student searches for cafés and comes across a search result which she finds acc
 
 
 # Database model
+![Database model](https://drive.google.com/file/d/0BxDFFSUDx9ryWHRoR09YZFh1dU0/view?usp=sharing)
 # REST endpoints
 # UI Architecture
 # Screens
