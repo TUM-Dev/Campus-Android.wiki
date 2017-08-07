@@ -88,7 +88,7 @@ Student searches for cafés and comes across a search result which she finds acc
 
 ***
 
-    8. https://tumcabe.in.tum.de/facility/{id}/votes/
+    9. https://tumcabe.in.tum.de/facility/{id}/votes/
 **Overview** : Saves vote for a facility given its id.  
 **Method** : POST  
 **Parameters** : id(Integer)  
@@ -97,6 +97,14 @@ Student searches for cafés and comes across a search result which she finds acc
 ***
 
 
-# UI Architecture
+# UI
+## Technical Architecture
+Following chart shows the important components of the architecture of the whole application and how they interact.
+![Architecture](https://github.com/shayansiddiqui/images/blob/master/Tca_facilities_architecture.png)
+
+## Activity Flow
+Various activities are part of this feature. Below is the chart of all the activities.
+![Activity Flow](https://github.com/shayansiddiqui/images/blob/master/TCA_facilities_activity_flow.png)
+
 # Screens
 
