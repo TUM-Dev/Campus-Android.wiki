@@ -97,13 +97,33 @@ Student searches for cafés and comes across a search result which she finds acc
 
 
 # User Interface
+Following sections explain the UI(android) of this feature.
 ## Technical Architecture
 Following chart shows the important components of the architecture of the whole application and how they interact.
 ![Architecture](https://github.com/shayansiddiqui/images/blob/master/Tca_facilities_architecture.png)
+
+There are 3 main components
+1. [**Activities**](https://github.com/TCA-Team/TumCampusApp/tree/master/app/src/main/java/de/tum/in/tumcampusapp/activities) : These are the screens which through which users interact with the application
+2. [**TumCabeClient**](https://github.com/TCA-Team/TumCampusApp/blob/master/app/src/main/java/de/tum/in/tumcampusapp/api/TUMCabeClient.java) : This class is responsible for making calls to the backend api using [retrofit](http://square.github.io/retrofit/) framework.
+3. [**Backend**](https://github.com/kordianbruck/tca-backend/) : This is a separate project written in PHP which handles all the api calls and makes interaction with the database. It also takes care of calling external apis if required.(Note : You need permissions to access this project)
+
 
 ## Activity Flow
 Various activities are part of this feature. Below is the chart of all the activities.
 ![Activity Flow](https://github.com/shayansiddiqui/images/blob/master/TCA_facilities_activity_flow.png)
 
 ## Screens
+1. **FacilityMainActivity**  
+<img src="https://github.com/shayansiddiqui/images/blob/master/TCA_facilities_FacilityMainActivity.png" height="350">
+
+2. **FacilityActivity**  
+<img src="https://github.com/shayansiddiqui/images/blob/master/TCA_facilities_FacilityActivity1.png" height="350"> 
+<img src="https://github.com/shayansiddiqui/images/blob/master/TCA_facilities_FacilityActivity2.png" height="350"> 
+
+3. **FacilityDisplayActivity**  
+<img src="https://github.com/shayansiddiqui/images/blob/master/TCA_facilities_FacilityDisplayActivity.png" height="350"> 
+
+4. **FacilityTaggingActivity**  
+<img src="https://github.com/shayansiddiqui/images/blob/master/TCA_facilities_FacilityTaggingActivity.png" height="350">
+
 
