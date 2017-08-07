@@ -1,0 +1,1 @@
+Users of TCA can tag and search facilities across all the TUM campuses. These facilities can belong to category predefined by the system such as Library, Cafe, Fußball, Table Tennis etc.
