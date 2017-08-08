@@ -80,3 +80,8 @@ well as the additional FavoriteFoodNotificationSettings Activity can be consider
 user to decide over his/hers preferred notification time. An example can be seen here:
 
 ![](https://github.com/t2m4k1/imagesTCA/blob/master/notSettings.png)
+
+![](https://github.com/t2m4k1/imagesTCA/blob/master/expcollapsed.png)
+
+
+
