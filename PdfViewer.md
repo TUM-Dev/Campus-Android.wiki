@@ -16,3 +16,5 @@ Additionally it was necessary to call the pdfView's fitToWidth() each time a lay
 This fragment is currently in use in the PlansActivity. Originally it contained a listview of all the plans.
 The view has been moved to a PlansViewFragment. This made it possible to swap out the PlansViewFragment (containing the list) with the PdfViewFragment. That makes it possible to click a pdf plan within the listview and instantly display it in the PdfViewFragment.
 
+![](https://github.com/t2m4k1/imagesTCA/blob/master/pdf.png)
+
