@@ -71,10 +71,12 @@ triggers a full run of scheduling notifications. scheduleFoodAlarms is then able
 complete rebuild of the scheduled alarms and does so for all the currently downloaded 
 cafeterias_menus, which are set as a user's favorite food. Additionally this method gets
 called after toggling the favorite status of a food.
+
 ![](https://github.com/t2m4k1/imagesTCA/blob/master/star.png)
 
 # Additional Work
 Since the only requirement was to add automatic rescheduling of alarms, the grouping of notifications as
 well as the additional FavoriteFoodNotificationSettings Activity can be considered an extra, allowing the
 user to decide over his/hers preferred notification time. An example can be seen here:
+
 ![](https://github.com/t2m4k1/imagesTCA/blob/master/notSettings.png)
