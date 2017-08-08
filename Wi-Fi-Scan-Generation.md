@@ -17,6 +17,7 @@ A full measurement consists of:
 
 
 To gather all this data, the following approach was used:
+
 Whenever a user connects to any wifi-hotspot, a wifi.STATE_CHANGE triggers a
 NetworkChangeReceiver. This receiver then initiates a WifiManager scan by calling
 startScan(). The default implementation of the android-sdk then requires another listener
