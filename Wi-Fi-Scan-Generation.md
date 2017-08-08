@@ -53,12 +53,17 @@ This currently means the maximum amount of time passed inbetween the last sync t
 The custom implementation of the LocationListener interface is responsible for requesting the single position update. It is required as additional information for giving the signal-strength a spatial mapping. It's also possible to specify a
 MINIMUM_ACCURACY_IN_METERS, which is the minimum threshold of horizontal accuracy a measurement needs to fulfill to be stored (and later synchronised). The same goes for the constant value: MAX_MILLISECONDS_PASSED, which restricts the "age" of a location measurement to be not older than the amount of milliseconds specified. 
 
-## Data Synchronisation
+## Backend
+A retrofit endpoint was added. It receives an array of wifi-measurements and stores each individual
+measurement to the TCA's server database. It automatically skips faulty measurements.
 
-Backend
-Endpoint
+# Future Ideas
+The accumulated data can be used for creating a wifi-heatmap, as it was previously planned.
+An additional idea might be to determine a user's current location without GPS, solely by knowing
+the surrounding APs and their signal strength.
 
-TCA-App
+How to enable?
+Utils - InternalSetting "WIFI_SCANS_ALLOWED" to "true"
+Utils - InternalSetting "WIFI_SCAN_MINIMUM_BATTERY_LEVEL" to a float inbetween 0 and 1.
 
-
-Future Ideas
+WIFI_SCAN_MINIMUM_BATTERY_LEVEL specifies the minimum amount of battery the user's phone needs to have to start new wifi-scans.
