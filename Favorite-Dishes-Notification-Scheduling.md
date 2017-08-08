@@ -62,7 +62,7 @@ favorite dishes served at its triggering date anymore.
 This method is implemented in the CafeteriaManager, and uses an innerjoin to determine the 
 intersection of favorite food (from favorite_dishes) and its serving information (from cafeterias_menus)
 at the given date: "dayMonthYear". This way it is possible to construct
-a Hashmap with key-value pairs consisting of: MensaId(Key) and all corresponding CafeteriaMenus
+a Hashmap with key-value pairs consisting of: MensaId(Key) and all corresponding (favorite) CafeteriaMenus
 accumulated in a HashSet (Value). This method is used by the FavoriteDishAlarmScheduler, which
 is responsible for both setting a FavoriteFoodAlarm as well as receiving the linked broadcast.
 
