@@ -5,7 +5,7 @@ Therefore it was necessary to implement a new fragment: "PdfViewFragment". It us
 https://github.com/barteksc/AndroidPdfViewer
 
 # barteksc's AndroidPdfViewer
-The dependency introduces a new view called "pdfView", which is the only UI component of the fragment.
+The dependency introduces a new view called "PDFView", which is the only UI component of the fragment.
 In its onResume() method, it loads the currently referenced pdf file. After it is loaded, the pdf is automatically displayed. To verify that a file is a pdf file, the method isFilePdf checks the first four bytes of the file for the
 String "%PDF". To change the currently assigned pdf file, it's necessary to call the fragment's setPdf(File) method.
 Before the assignment is done, isFilePdf is evaluated, so that there are only valid Pdfs assigned.
