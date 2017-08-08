@@ -7,8 +7,8 @@ food as his/her favorite dish and sending notifications whenever this specific
 dish is served.
 
 # Alarms and Notifications
-For making sure that an action gets repeated after a certain time intervals
-alarms were used. They provide a conveniant way of scheduling an action in the
+For making sure that an action gets repeated after a certain time interval,
+android Alarms were used. They provide a conveniant way of scheduling an action in the
 future. This allows us to fire a notification after a given period of time.
 The only open question remains: How to determine whether the app needs to trigger a notification or not?
 
