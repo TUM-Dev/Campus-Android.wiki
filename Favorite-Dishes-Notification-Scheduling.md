@@ -76,8 +76,15 @@ called after toggling the favorite status of a food.
 
 # Additional Work
 Since the only requirement was to add automatic rescheduling of alarms, the grouping of notifications as
-well as the additional FavoriteFoodNotificationSettings Activity can be considered an extra, allowing the
-user to decide over his/hers preferred notification time. An example can be seen here:
+well as the additional CafeteriaNotificationSettingsActivity can be considered an extra, allowing the
+user to decide over his/hers preferred notification time. By clicking the "Save" - button, the user's
+notification time preference is stored to the shared preferences. This is done by instantiating an object
+of CafeteriaNotificationSettings. This object stores for each workday (monday to friday) the preferred
+hour-minute tuple to the SharedPreferences. Its method saveWholeSchedule takes an arraylist as parameter
+consisting of Android SDK Pairs<Integer, Integer>, which contain the hour and the minute set by the user.
+This method is then called whenever the user clicks save. It should be mentioned that this leads to
+rescheduling all alarms. In case the user didn't actually change his preferred time, no rescheduling happens.
+The notifications and their settings can be seen here:
 
 ![](https://github.com/t2m4k1/imagesTCA/blob/master/notSettings.png)
 
