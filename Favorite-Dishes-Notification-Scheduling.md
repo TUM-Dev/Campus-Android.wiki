@@ -20,7 +20,8 @@ The TCA app offers two local SQLite databases:
 Both of them are accessed via a CafeteriaMenuManager object. Additionally it takes care of synchronising the
 cafeterias_menus database, at the very least every TIME_TO_SYNC seconds. Currently this value is set to an
 interval of one day. This means, every day there's sufficient data for constructing notifications for the
-next two weeks.
+next two weeks. This also means, that by adding the rescheduling to the daily synchronisation, automatic
+rescheduling can be achieved.
 
 
 # Previous State
