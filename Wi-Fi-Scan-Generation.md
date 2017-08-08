@@ -67,3 +67,6 @@ Utils - InternalSetting "WIFI_SCANS_ALLOWED" to "true"
 Utils - InternalSetting "WIFI_SCAN_MINIMUM_BATTERY_LEVEL" to a float inbetween 0 and 1.
 
 WIFI_SCAN_MINIMUM_BATTERY_LEVEL specifies the minimum amount of battery the user's phone needs to have to start new wifi-scans.
+
+
+![](https://github.com/t2m4k1/imagesTCA/blob/master/measurement.png)
