@@ -16,6 +16,7 @@ The only open question remains: How to determine whether the app needs to trigge
 The TCA app offers two local SQLite databases:
 * cafeterias_menus - holding the information about all served dishes in all cafeterias for the next two weeks
 * favorite_dishes - containing all the information about the user's favorite dishes, including where it was served
+
 Both of them are accessed via a CafeteriaMenuManager object. Additionally it takes care of synchronising the
 cafeterias_menus database, at the very least every TIME_TO_SYNC seconds. Currently this value is set to an
 interval of one day. This means, every day there's sufficient data for constructing notifications for the
