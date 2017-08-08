@@ -40,7 +40,7 @@ This recursion breaks by not starting a new postDelayed call when the last scan 
 SSID match. It is implemented as a singleton and therefore takes care there is always only one instance at a time.
 Its method startRepetition does the previously mentioned random number generation and after waiting for
 this time period, starts the new WifiManager scan.
-The amount of seconds is generated inbetween: MIN_TIME_PASSED_IN_SECONDS and MAX_TIME_PASSED_IN_SECONDS
+The amount of seconds is generated inbetween MIN_TIME_PASSED_IN_SECONDS and MAX_TIME_PASSED_IN_SECONDS.
 
 ### WifiMeasurementManager
 Since synchronising to the backend after each individual measurement is highly inefficient, the WifiMeasurementManager
