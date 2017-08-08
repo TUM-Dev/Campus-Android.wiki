@@ -20,9 +20,7 @@ To gather all this data, the following approach was used:
 
 Whenever a user connects to any wifi-hotspot, a wifi.STATE_CHANGE triggers a
 NetworkChangeReceiver. This receiver then initiates a WifiManager scan by calling
-startScan(). The default implementation of the android-sdk then requires another listener
-to work on the accumulated scan results: "ScanResultsAvailableReceiver". It was already 
-implemented to take care of the automatic eduroam setup. The onReceive method
+startScan(). After the scan finishes, its details are then available in another listener: "ScanResultsAvailableReceiver". It was already implemented to take care of the automatic eduroam setup. The onReceive method
 is then extended by adding a check, looking for any networks with SSID "lrz" or "eduroam"
 within the scan results. To this point, the available information does not yet contain any location information. 
 It is therefore necessary to pass each matched wifi-scan to the storeWifiMeasurement method.
