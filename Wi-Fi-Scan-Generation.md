@@ -45,9 +45,13 @@ The amount of seconds is generated inbetween: MIN_TIME_PASSED_IN_SECONDS and MAX
 
 ### WifiMeasurementManager
 Since synchronising to the backend after each individual measurement is highly inefficient, the WifiMeasurementManager
-handles the insertion of deletion of measurements to a local SQLite table: "wifi_measurement". Its uploadMeasurementsToRemote (i.e. the backend) method is called 
-### WifiMeasurementLocationListener
+handles the insertion of deletion of measurements to a local SQLite table: "wifi_measurement". Its uploadMeasurementsToRemote (i.e. the backend) method is called, each time StartSyncReceiver receives a broadcast message.
+This currently means the maximum amount of time passed inbetween the last sync to the backend is StartSyncReceiver's
+"START_INTERVAL", which is currently set to three hours. Given that a user is connected to the internet, this means that his scans will be synchronized to the backend at least every three hours. It is important to note that the uploadMeasurementsToRemote - method also purges all the locally stored wifi-measurements after a successful sync.
 
+### WifiMeasurementLocationListener
+The custom implementation of the LocationListener interface is responsible for requesting the single position update. It is required as additional information for giving the signal-strength a spatial mapping. It's also possible to specify a
+MINIMUM_ACCURACY_IN_METERS, which is the minimum threshold of horizontal accuracy a measurement needs to fulfill to be stored (and later synchronised). The same goes for the constant value: MAX_MILLISECONDS_PASSED, which restricts the "age" of a location measurement to be not older than the amount of milliseconds specified. 
 
 ## Data Synchronisation
 
