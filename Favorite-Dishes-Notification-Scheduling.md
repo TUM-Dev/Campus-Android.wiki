@@ -1,6 +1,6 @@
 # Introduction
-A common situation known to every student is to be sitting in the university,
-while not having any idea where to eat next. Often this leads to blindly walking
+A common situation known to every student is to be completely under/overwhelmed by
+the options of where to eat. Often this leads to blindly walking
 towards the food trucks outside of the campus, even though they often serve at
 higher prices. One way to solve this issue, lies in letting the app's user mark
 food as his/her favorite dish and sending notifications whenever this specific
