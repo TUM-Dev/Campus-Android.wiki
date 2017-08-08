@@ -30,7 +30,7 @@ In it, the Android-SDK's location manager is queried by requesting a single loca
 This handler is used for starting the next wifi-scan and therefore leads to a recursion. This recursion
 only stops when there was no eduroam/lrz - SSID found in the last WifiManager-Scan.
 
-PICTURE
+![](https://github.com/t2m4k1/imagesTCA/blob/master/recursion2.png)
 
 The following three classes therefore need to be explained further.
 
