@@ -2,6 +2,5 @@
 
 # Instructions
 
-[[HowTo-build-TumCampusApp]]
-[[TUMO-API-Error-handling]]
-[[]]
+[[How to build TumCampusApp]]
+[[TUMO API Error handling]]
