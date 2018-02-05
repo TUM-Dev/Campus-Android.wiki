@@ -51,6 +51,11 @@ protected void onCreate(Bundle savedInstanceState) {
         KinoLocalRepository.db = TcaDb.getInstance(this);
         kinoViewModel = new KinoViewModel(KinoLocalRepository.INSTANCE, KinoRemoteRepository.INSTANCE, disposable);
         ...
+
+}
+ @Override
+    protected void onStart() {
+        super.onStart();
         //access:
         kinoViewModel.getAllKinos()
                      .doOnError(throwable -> setContentView(R.layout.layout_error))
