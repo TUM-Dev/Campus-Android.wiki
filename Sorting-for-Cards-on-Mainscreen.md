@@ -14,3 +14,8 @@
 
 - Simply drag and drop cards on their target position.
 - The position in the SharedPreferences will be updated and it'll stay the same even upon restart.
+
+Constraints: 
+
+1) You can not drop a card below the RestoreCard.
+2) You can not drop a card before the SupportUsCard (Dismiss it first)
