@@ -2,6 +2,15 @@
 
 Since version 1.5.2 we no longer use any cursors or raw db queries but instead Room.
 
+For most cases nothing has changed and you can use the manager as usual, however the goal is to implement MVVM for every ui. 
+Activities that already implement MVVM:
+- KinoActivity
+- MensaActivity
+
+The following diagram shows the architecture for MVVM enabled Activites
+
+![MVVM](https://developer.android.com/topic/libraries/architecture/images/final-architecture.png)
+
 ## Room in a nutshell
 
 - Provides abstraction layer over SQLite
