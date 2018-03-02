@@ -1,6 +1,31 @@
 [Home](https://github.com/TCA-Team/TumCampusApp/wiki)
 
-# Instructions
+## Guides
 
-[[How to build TumCampusApp]]
-[[TUMO API Error handling]]
+ - [[How to build TumCampusApp]]
+ - [[TUMO API Error handling]]
+ - [[Quality Assurance]]
+ - [[Wi Fi Scan Generation]]
+
+## Development
+
+ - [[For Beginners: App Architecture]]
+ - [[Database Access with Room and RxJava]]
+ - [[App Components (HowTo)]]
+
+### Components
+
+ - [[Barrier Free Information]]
+ - [[Facilities]]
+ - [[Favorite Dish Notifications]]
+ - [[GCM Message format]]
+ - [[PdfViewer]]
+ - [[SimpleStickyListHeadersAdapter]]
+ - [[Sorting for Cards on Mainscreen]]
+ - [[Study Cards]]
+
+
+## Quality Assurance
+
+ - [[Code style with Checkstyle]]
+ - [[Writing tests with Robolectric]]
