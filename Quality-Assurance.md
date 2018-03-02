@@ -22,3 +22,4 @@ A number of static analysis measures are taken:
 ## Pull Request helpers
 
 [Violation comments to Github](https://github.com/jenkinsci/violation-comments-to-github-plugin) Jenkins plugin is used to assist by inserting *Codestyle* and statis source analysis violations into specific lines within the change domain. For example [PR #735](https://github.com/TCA-Team/TumCampusApp/pull/735) shows how these comments are inserted.
+One of possible downsides of using *Violation comments to Github* is that parser has to exist in order to be able to integrate it within the system. [Violations lib](https://github.com/tomasbjerre/violations-lib/tree/master/src/main/java/se/bjurr/violations/lib/parsers) contains a directory of parsers for reference of personal implementation.
