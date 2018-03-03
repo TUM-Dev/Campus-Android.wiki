@@ -4,6 +4,8 @@ Robolectric framework replaces Android SDK so that tests that use Android intern
 
 In essence Android internals are replaced by Robolectric shadows which are the core of the framework.
 
+[Robolectric documentation](http://robolectric.org) itself is quite short but sufficient for initial view.
+
 ## Writing tests
 
 Each Robolectric class starts with runner annotation:
@@ -41,3 +43,7 @@ public class MyShadowBitmap {
 ```java
 MyShadowBitmap.SOME_STATIC_VARIABLE = "abc123";
 ```
+
+## My tests fail because of *something* *something* database cursor.. *?*
+
+Database objects cannot persist in-between tests, the database needs to be closed, else the above *cryptic* error shows up.
