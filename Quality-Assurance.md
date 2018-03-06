@@ -2,7 +2,7 @@ This wiki page sums up methodologies and measures for TUM Campus App to keep up 
 
 ## Continuous Integration worker
 
-TUM Campus App uses [Jenkins automation server](https://jenkins.io) and is hosted at [wdkk.de](https://server4.wdkk.de/job/TCA-Android/)
+TUM Campus App uses [Jenkins automation server](https://jenkins.io) and is hosted at [server4.wdkk.de](https://server4.wdkk.de/job/TCA-Android/)
 
 [[Jenkins configuration]] wiki page describes how was Jenkins set-up.
 ## Automated tests
