@@ -29,3 +29,4 @@
 
  - [[Code style with Checkstyle]]
  - [[Writing tests with Robolectric]]
+ - [[Jenkins configuration]]
