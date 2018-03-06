@@ -4,6 +4,7 @@ This wiki page sums up methodologies and measures for TUM Campus App to keep up 
 
 TUM Campus App uses [Jenkins automation server](https://jenkins.io) and is hosted at [wdkk.de](https://server4.wdkk.de/job/TCA-Android/)
 
+[[Jenkins configuration]] wiki page describes how was Jenkins set-up.
 ## Automated tests
 
 A mix of unit tests and integration tests through [Robolectric](https://github.com/TCA-Team/TumCampusApp/wiki/Writing-tests-with-Robolectric) framework are used.
