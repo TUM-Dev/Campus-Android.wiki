@@ -1,4 +1,5 @@
-This component provides a chat for the user. They automatically join chatrooms of the lectures he attends in the current semester. Furthermore, he can create private chatrooms which can be joined via QR Code.
+This component provides a chat for the user. They automatically join chatrooms of the lectures they attend in the current semester. Furthermore, the user can create private chatrooms which can be joined via QR Code.<br/>
+Befor the migration to Googles Room Persistency Library the database and server requests were handled by the `ChatRoomManager` and `ChatMessageManager`. In course of the migration all database queries were moved to a so called data access object (DAO). Google proposes the use of the Model-View-ViewModel pattern for applications with Room. Therefore. the `ChatMessageViewModel` was introduced for solely handling database and server requests regarding the chat messages via calls to a remote and local repository. [RxJava](https://github.com/TCA-Team/TumCampusApp/wiki/Database-Access-with-Room-and-RxJava#rxjava-in-a-nutshell) was introduced for asynchronous programming and in order to prevent that work is done on the ui thread.
 
 # Structure
 ## Activity
@@ -6,7 +7,7 @@ This component provides a chat for the user. They automatically join chatrooms o
 * `ChatRoomsActivity`
 * `JoinRoomScanActivity`
 
-This component consists of two different screens. `ChatRoomsActivity` provides an overview about chatrooms the user already joined and possible chatrooms the user could join which are based on the attending lectures of the user. From this activity you can enter the `ChatActivity`, which provides the actual chat, by clicking on a chatroom. Furthermore, if the user wants to join a privat chatroom he can do this by clicking on the menu point _Enter Chatroom_ which starts the `JoinRoomScanActivity` that contains all the logic for reading the QR Code. The `ChatActivity` provides the actual chat. The user can send and receive messages and display the QR code other users need to join this room.
+This component consists of two different screens. `ChatRoomsActivity` provides an overview about chatrooms the user already joined and possible chatrooms the user could join which are based on the attending lectures of the user. From this activity you can enter the `ChatActivity`, which provides the actual chat, by clicking on a chatroom. Furthermore, if the user wants to join a privat chatroom he can do this by clicking on the menu point _Enter Chatroom_ which starts the `JoinRoomScanActivity` that contains all the logic for reading the QR Code. The `ChatActivity` provides the actual chat. The user can send and receive messages and display the QR code other users need to join this room. 
 
 ## Adapter
 * `ChatRoomListAdapter`
