@@ -28,15 +28,27 @@ These are the different models needed for the chat.
 
 ## API
 Different APIs are used by the chat. The following listing describes which functionality uses which API.
-* create a chatroom:/Api/chat/rooms/
-* get a chatroom:/Api/chat/rooms/{room}
-* leave a chatroom:/Api/chat/rooms/{room}/leave/
-* sending a message:/Api/chat/rooms/{room}/message/
-* update a message:/Api/chat/rooms/{room}/message/{message}/
-* get recent messages:/Api/chat/rooms/{room}/messages/
-* get older messages:/Api/chat/rooms/{room}/messages/{page}/
-* create a member:/Api/chat/members/
-* get a member:/Api/chat/members/{lrz_id}/
-* get rooms of a member:/Api/chat/members/{memberId}/rooms/
-* get public keys of a member:/Api/chat/members/{memberId}/pubkeys/
-* upload a registration id:/Api/chat/members/{memberId}/registration_ids/add_id
+* create a chatroom:<br/>
+/Api/chat/rooms/
+* get a chatroom:<br/>
+/Api/chat/rooms/{room}
+* leave a chatroom:<br/>
+/Api/chat/rooms/{room}/leave/
+* sending a message:<br/>
+/Api/chat/rooms/{room}/message/
+* update a message:<br/>
+/Api/chat/rooms/{room}/message/{message}/
+* get recent messages:<br/>
+/Api/chat/rooms/{room}/messages/
+* get older messages:<br/>
+/Api/chat/rooms/{room}/messages/{page}/
+* create a member:<br/>
+/Api/chat/members/
+* get a member:<br/>
+/Api/chat/members/{lrz_id}/
+* get rooms of a member:<br/>
+/Api/chat/members/{memberId}/rooms/
+* get public keys of a member:<br/>
+/Api/chat/members/{memberId}/pubkeys/
+* upload a registration id:<br/>
+/Api/chat/members/{memberId}/registration_ids/add_id
