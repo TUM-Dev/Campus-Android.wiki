@@ -12,7 +12,7 @@ This component consists of two different screens. `ChatRoomsActivity` provides a
 * `ChatRoomListAdapter`
 * `ChatHistoryAdapter`
 
-Before the migration to google room persistency both adapters were subclasses of `CursorAdapter`. In the course of the migration we get rid of all cursors the activities described above used for accessing data fetched via SQLite raw queries. In order to make the adapters work properly they were rewritten. Both are subclasses of `BaseAdapter` which is a common base class of implementation for an Adapter that can be used in `ListView`. The `ChatRoomListAdapter` displays the different chatrooms the user has joined or could join. `ChatHistoryAdapter` displays the messages. Each message object contains information whether it is an outgoing or incoming message.
+Before the migration to google room persistency both adapters were subclasses of `CursorAdapter`. In the course of the migration we get rid of all cursors the activities described above used for accessing data fetched via SQLite raw queries. In order to make the adapters work properly they were rewritten. Both are subclasses of `BaseAdapter` which is a common base class of implementation for an adapter that can be used in `ListView`. The `ChatRoomListAdapter` displays the different chatrooms the user has joined or could join. `ChatHistoryAdapter` displays the messages. Each message object contains information whether it is an outgoing or incoming message.
 
 ## Model
 * ChatMember
