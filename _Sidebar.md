@@ -23,6 +23,7 @@
  - [[SimpleStickyListHeadersAdapter]]
  - [[Sorting for Cards on Mainscreen]]
  - [[Study Cards]]
+ - [[Chat]]
 
 
 ## Quality Assurance
