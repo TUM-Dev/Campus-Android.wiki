@@ -77,11 +77,11 @@ protected void onCreate(Bundle savedInstanceState) {
 
 ## Helpful packages/classes
 
-Location of DAOs, Migrations, and the Database:
+Location of Migrations and the Database:
 - https://github.com/TCA-Team/TumCampusApp/tree/master/app/src/main/java/de/tum/in/tumcampusapp/database
 
-Location of available viewmodels (or RxJava integrations)
-- https://github.com/TCA-Team/TumCampusApp/tree/master/app/src/main/java/de/tum/in/tumcampusapp/viewmodel
+Location of available viewmodels (or RxJava integrations for Cafeteria)
+- https://github.com/TCA-Team/TumCampusApp/tree/master/app/src/main/java/de/tum/in/tumcampusapp/component/ui/cafeteria/details
 
-Corresponding repositories for RxJava ViewModels
-- https://github.com/TCA-Team/TumCampusApp/tree/master/app/src/main/java/de/tum/in/tumcampusapp/repository
+Corresponding repositories for RxJava ViewModels (for Cafeteria)
+- https://github.com/TCA-Team/TumCampusApp/tree/master/app/src/main/java/de/tum/in/tumcampusapp/component/ui/cafeteria/repository
