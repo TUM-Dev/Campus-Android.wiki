@@ -7,7 +7,7 @@ Befor the migration to [Googles Room Persistency Library](https://github.com/TCA
 * `ChatRoomsActivity`
 * `JoinRoomScanActivity`
 
-This component consists of two different screens. `ChatRoomsActivity` provides an overview about chatrooms the user already joined and possible chatrooms the user could join which are based on the attending lectures of the user. From this activity you can enter the `ChatActivity`, which provides the actual chat, by clicking on a chatroom. Furthermore, if the user wants to join a privat chatroom he can do this by clicking on the menu point _Enter Chatroom_ which starts the `JoinRoomScanActivity` that contains all the logic for reading the QR Code. The `ChatActivity` provides the actual chat. The user can send and receive messages and display the QR code other users need to join this room. 
+This component consists of two different screens. `ChatRoomsActivity` provides an overview about chatrooms the user already joined and possible chatrooms the user could join which are based on the lectures the user attends. From this activity you can enter the `ChatActivity`, which provides the actual chat, by clicking on a chatroom. Furthermore, if the user wants to join a privat chatroom he can do this by clicking on the menu point _Enter Chatroom_ which starts the `JoinRoomScanActivity` that contains all the logic for reading the QR Code. The `ChatActivity` provides the actual chat. The user can send and receive messages and display the QR code other users need to join this room. 
 
 ## Adapter
 * `ChatRoomListAdapter`
