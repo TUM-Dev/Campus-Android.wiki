@@ -28,7 +28,7 @@
 ### User Stories
 
  - [[User Stories: Room Finder]]
-
+ - [[User stories: Study Cards]]
 ## Quality Assurance
 
  - [[Code style with Checkstyle]]
