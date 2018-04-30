@@ -1,6 +1,6 @@
 **Searching for a room**
 
-1. As a student, I want to be able to search for a room by name, so that I can find rooms whose name I know. 
+- As a student, I want to be able to search for a room by name, so that I can find rooms whose name I know. 
 2. As a student, I get suggestions for incomplete or slightly misspelled names, so that I can find the room even if I do not know its exact name.
 
 **Navigation to room**
