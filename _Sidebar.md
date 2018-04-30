@@ -29,6 +29,7 @@
 
  - [[User Stories: Room Finder]]
  - [[User stories: Study Cards]]
+ - [[User stories: Ticket Sales]]
 ## Quality Assurance
 
  - [[Code style with Checkstyle]]
