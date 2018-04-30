@@ -14,5 +14,5 @@
 - As a student, I want to be able to select favorite lectures which can be accessed by a shortcut, so that I do not have to enter the same lecture every time. 
 - As a student, I want a shortcut to the cards of the lecture I’m currently in, so that I do not need to enter the lecture manually. (only when TUMonline calendar is shared)
 
-Admin control
+**Admin control**
 - As an admin, I want to be able to delete inappropriate content, so that the study cards are not misused. 
