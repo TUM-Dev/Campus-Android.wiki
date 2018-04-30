@@ -25,6 +25,9 @@
  - [[Study Cards]]
  - [[Chat]]
 
+### User Stories
+
+ - [[User Stories: Room Finder]]
 
 ## Quality Assurance
 
