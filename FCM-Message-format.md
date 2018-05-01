@@ -1,6 +1,6 @@
-This page describes the payload of a message received via GCM. The whole object is the payload of the GCM Message - do not confuse the payload of the message with the payload of the GCM message, these are two different things. Structure is as follows:
+This page describes the payload of a message received via FCM (Firebase Cloud Messaging). The whole object is the payload of the FCM Message - do not confuse the payload of the message with the payload of the FCM message, these are two different things. Structure is as follows:
 
-GCM Message -> GCM Payload -> TCA Message -> TCA Payload
+FCM Message -> FCM Payload -> TCA Message -> TCA Payload
 
 ## General layout
 
@@ -21,10 +21,10 @@ GCM Message -> GCM Payload -> TCA Message -> TCA Payload
    * 2 - Update
    * 3 - Alert
 2. **notification**: _integer_ - notification id on the server (PK)
-3. **payload**: _string_ - contains a json formatted string which contains the data. This string should be parsed by the client library. The total limit of a GCM message is currently 4kBs.
+3. **payload**: _string_ - contains a json formatted string which contains the data. This string should be parsed by the client library. The total limit of a FCM message is currently 4kBs.
 
 ### Type 0: Do nothing
-This message type should do nothing but inform the server that it received this gcm notification. Refer to the backend documentation for further information
+This message type should do nothing but inform the server that it received this FCM notification. Refer to the backend documentation for further information
 
 ### Type 1: Chat
 ```json
