@@ -18,7 +18,7 @@
  - [[Barrier Free Information]]
  - [[Facilities]]
  - [[Favorite Dish Notifications]]
- - [[GCM Message format]]
+ - [[FCM Message format]]
  - [[PdfViewer]]
  - [[SimpleStickyListHeadersAdapter]]
  - [[Sorting for Cards on Mainscreen]]
