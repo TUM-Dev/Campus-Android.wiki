@@ -1,4 +1,5 @@
 # Introduction
+**Note: The PdfViewer dependency has been dropped during our switch to API 21+ due to its size, the current version uses PdfRenderer (see [#743](https://github.com/TCA-Team/TumCampusApp/issues/743)). The information below might be useful if changes have to be made to the old version.**
 
 The integration of a PdfViewer allows a userfriendly way of displaying Pdf-files without leaving the TCA app.
 Therefore it was necessary to implement a new fragment: "PdfViewFragment". It uses the dependency:
