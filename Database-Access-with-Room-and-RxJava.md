@@ -27,6 +27,9 @@ with observable streams.
 - We use RxJava in combination with Room to get so called Flowables. A Flowable is an Observable that emits items whenever the data is changed in the database (and oc initially)
 - Also with rxjava no work is done on the ui thread, only the code that is within the subscribe method.
 
+Further resources: 
+* [RxJava repository (readme + wiki)](https://github.com/ReactiveX/RxJava)
+* [Longer explanation for beginners](https://github.com/Froussios/Intro-To-RxJava)
 ## How to use room in an Activity?
 
 A: Depends on whether we already introduced RxJava for this or not.
