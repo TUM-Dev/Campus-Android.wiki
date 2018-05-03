@@ -1,14 +1,6 @@
-**Searching for a room**
-
 - (13SP) As a student, I get suggestions for incomplete or slightly misspelled names, so that I can find the room even if I do not know its exact name.
-
-**Navigation to room**
-
 - (8SP) As a student, I can see the route from my current location to the selected room in Google Maps, so that I can easily find it.
 - (5SP) As a student, I want to know the distance and time it will take to go from my current location to the next spot on campus, so that I know when to make my way. [can also be used between Stammgelände and Garching -> also use MVV information]
-
-**Search history and saved rooms**
-
 - (13SP) As a student, I want to see the room finder maps integrated into google maps with the respective zoom level, so that there is no need to switch between the views manually. [zoom in -> more fine-grained room finder map will be overlaid in map] - **Is this even possible?**
 
 **Optional**
