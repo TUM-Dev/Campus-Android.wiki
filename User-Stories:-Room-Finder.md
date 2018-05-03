@@ -3,6 +3,8 @@
 - (5SP) As a student, I want to know the distance and time it will take to go from my current location to the next spot on campus, so that I know when to make my way. [can also be used between Stammgelände and Garching -> also use MVV information]
 - (13SP) As a student, I want to see the room finder maps integrated into google maps with the respective zoom level, so that there is no need to switch between the views manually. [zoom in -> more fine-grained room finder map will be overlaid in map] - **Is this even possible?**
 
+TODO: Get GPS coordinates of room
+
 **Optional**
 
 - (optional, really not needed) As a student, I want to be able to send the location of a room to a friend via WhatsApp, so that I can easily coordinate meetings.
