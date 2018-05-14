@@ -24,6 +24,7 @@
  - [[Sorting for Cards on Mainscreen]]
  - [[Study Cards]]
  - [[Chat]]
+ - [[Ticket Sale: API and database concept]]
 
 ### User Stories
 
