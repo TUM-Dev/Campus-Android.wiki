@@ -26,7 +26,7 @@
 **Columns:**
 
 | ticket_payment (INT/PK/AI) | name (STRING) | min_amount (DOUBLE) | config (STRING) |
-| --- | --- | --- |
+| --- | --- | --- | --- |
 
 # API Endpoints
 
