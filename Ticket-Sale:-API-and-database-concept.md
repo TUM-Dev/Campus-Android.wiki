@@ -37,7 +37,7 @@
 
 ## Get All Events
 
-GET - https://app.tum.de/Api/ticket/events/
+GET - https://app.tum.de/Api/ticket/event/list
 
 Return: all events including name, event ID, date and time, location, price, number of available tickets
 
@@ -45,7 +45,7 @@ Return: all events including name, event ID, date and time, location, price, num
 
 ## Buy Ticket
 
-POST - Api/ticket/events/'eventid'/buy/
+POST - Api/ticket/event/'eventid'/buy/
 
 Params: member ID
 
@@ -69,7 +69,7 @@ TODO: create issue
 
 ## Check Ticket Validity
 
-GET - https://app.tum.de/Api/ticket/events/'eventid'/tickets/
+GET - https://app.tum.de/Api/ticket/event/'eventid'/tickets/
 
 Param: Ticket as QR Code
 
