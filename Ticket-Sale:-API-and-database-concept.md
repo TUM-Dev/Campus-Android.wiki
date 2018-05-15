@@ -1,34 +1,39 @@
 # Database Tables
 
-### TBL1: Events -> We can reuse the information from the TBL:news
+### TBL1: event
 
 **Columns:**
 
-| Event-ID (INT) | News-ID (INT) |
-| --- | --- |
+| event (INT/PK/AI) | file (INT/FK) | title (STRING) | description (STRING) | locality (STRING) | date (DATETIME) | link (STRING) |
+| --- | --- | --- | --- | --- | --- | --- |
 
-### TBL2: Ticket Types -> one event can have several ticket types (necessary?)
-
-**Columns:**
-
-Ticket-Type-ID (INT) | Event-ID (INT) | Price (FLOAT) | Contingent (INT) | Available (INT)
-| --- | --- | --- | --- | --- |
-
-### TBL3: Purchase History
+### TBL2: ticket_type
 
 **Columns:**
 
-Purchase-ID (INT) | Student-ID (INT) | Date-of-Purchase (DATE) | Date-of-Redemption (DATE) | Payment-Type-ID (INT) | Ticket (STRING)
-| --- | --- | --- | --- | --- | --- |
+| ticket_type (INT/PK/AI) | event (INT/FK) | price (DOUBLE) | contingent (INT) |
+| --- | --- | --- | --- |
 
-### TBL4: Payment Types
+### TBL3: ticket_history
 
 **Columns:**
 
-Payment-Type-ID (INT) | Name (STRING) | Min-Amount (FLOAT)
+| ticket_history (INT/PK/AI) | member (INT/FK) | ticket_payment (INT/FK) | ticket_type (INT/FK) | purchase (TIMESTAMP) | redemption (TIMESTAMP) | created (TIMESTAMP/CT) | code (STRING) |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+
+### TBL4: ticket_payment
+
+**Columns:**
+
+| ticket_payment (INT/PK/AI) | name (STRING) | min_amount (DOUBLE) | config (STRING) |
 | --- | --- | --- |
 
 # API Endpoints
+
+* list
+* mytickets
+* reserveticket
+* pay
 
 ## Get All Events
 
@@ -66,7 +71,9 @@ TODO: create issue
 
 ## Get Tickets for Student
 
-GET - https://app.tum.de/Api/ticket/'memberid'/ 
+POST - https://app.tum.de/Api/ticket/my
+params:
+chatAuthentication
 
 Return: all purchased tickets for a member ID
 
