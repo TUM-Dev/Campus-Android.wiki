@@ -1,7 +1,21 @@
 # Database Tables
 
-* Events: eventId, name, date, time, location, price, #tickets total, #tickets free
-* Tickets: eventId, ticketNr, randomString, memberId, validFlag
+TBL1: Events -> We can reuse the information from the TBL:news 
+Columns:
+Event-ID (INT) | News-ID (INT)
+
+TBL2: Ticket Types -> one event can have several ticket types (necessary?)
+Columns:
+Ticket-Type-ID (INT) | Event-ID (INT) | Price (FLOAT) | Contingent (INT) | Available (INT)
+
+TBL3: Purchase History
+Columns:
+Purchase-ID (INT) | Student-ID (INT) | Date-of-Purchase (DATE) | Date-of-Redemption (DATE) | Payment-Type-ID (INT) | Ticket (STRING)
+
+TBL4: Payment Types
+Columns:
+Payment-Type-ID (INT) | Name (STRING) | Min-Amount (FLOAT)
+
 
 # API Endpoints
 
