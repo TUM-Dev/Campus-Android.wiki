@@ -30,53 +30,74 @@
 
 # API Endpoints
 
-* list
-* mytickets
-* reserveticket
-* pay
 
-## Get All Events
+## Event Information
 
-GET - https://app.tum.de/Api/ticket/event/list
+### Get information for all events.
 
-Return: all events including name, event ID, date and time, location, price, number of available tickets
+GET api/event/list
 
-[Issue](https://github.com/TCA-Team/TumCampusApp/issues/815)
+**Parameters:**
 
-## Buy Ticket
+* earliest (optional) -> only return events that happen at or after the specified timestamp
+* latest (optional) -> only return events that happen at or before the specified timestamp
+* id (optional) -> only return event with the defined ID
 
-POST - Api/ticket/event/'eventid'/buy/
+Response { “event_list”: { “$eventID1”: { “event”: “$eventID”, “title”: “...”, “description”: “...”, “file”: “$PictureLink”, “locality”: “...”, “date”: $timestamp, “link”: “$url” }, “$eventID2”: {...}, ... } }
 
-Params: member ID
+### Fuzzy search for an event. Only returns information shown in the single cards of the event overview.
 
-1. createTicket(Matrikelnummer, EventID)
-2. updateTicketCounter()
-3. sendPurchaseSummaryMail(email_address)
+GET api/event/list/search
 
-Return: Ticket as QR Code
+**Parameters:**
 
-TODO: create issue
+* search_string (required)
 
-## Get Tickets for Student
+Response { “event_list”: { “$eventID1”: {  “event”: “$eventID”, “title”: “...”, “description”: “...”, ... }, “$eventID2”: {...}, ... } }
 
-POST - https://app.tum.de/Api/ticket/my
-params:
-chatAuthentication
+## Ticket Information
 
-Return: all purchased tickets for a member ID
+### Get list of purchased tickets for a particular user. Return value for ticketList is null if no tickets have been purchased.
 
-TODO: create issue
+GET api/event/ticket/my
 
-## Check Ticket Validity
+**Parameters:**
 
-GET - https://app.tum.de/Api/ticket/event/'eventid'/tickets/
+* event_id (optional) -> only return ticket for one certain event
 
-Param: Ticket as QR Code
+Response { ”ticket_list”: { “$eventID1”: { “ticket_payment”: $paymentType, “code”: “$ticketCode”, “ticket_type”: “$ticketType” } } }
 
-Invalidate ticket to avoid repeated usage
+## Ticket Reservation
 
-Return: true or false
+### Reserve a ticket when user enters payment process. User will receive a ticket ID that they can use to perform the purchase later on.
 
-TODO: create issue
+POST api/event/ticket/reserve
 
-***
+**Parameters:**
+
+* member_id (required): ID of student
+* ticket_type (required): ID of ticket type (-> implies eventID)
+
+Response { “ticket_history”: $ticketID }
+
+### Cancel a previous reservation.
+
+POST api/event/ticket/reserve/cancel
+
+**Parameters:**
+
+* ticket_history (required) -> ticket ID
+
+Response { “success”: true }
+
+## Ticket Payment
+### Buy a ticket that was reserved beforehand.
+
+POST api/event/ticket/payment/purchase
+
+**Parameters:**
+
+* ticket_history (required) -> ticket ID retrieved before from ticket reservation
+* payment_information (required) -> includes payment_type; contains data required to perform purchase; content depends on payment_type
+
+Response { ”ticket”: { “event”: “$eventID”, “ticket_payment”: $paymentType, “code”: “$ticketCode”, “ticket_type”: “$ticketType” } }
