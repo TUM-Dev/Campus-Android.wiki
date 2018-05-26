@@ -43,7 +43,7 @@ GET api/event/list
 * latest (optional) -> only return events that happen at or before the specified timestamp
 * id (optional) -> only return event with the defined ID
 
-Response { “event_list”: { “$eventID1”: { “event”: “$eventID”, “title”: “...”, “description”: “...”, “file”: “$PictureLink”, “locality”: “...”, “date”: $timestamp, “link”: “$url” }, “$eventID2”: {...}, ... } }
+Response { { “event”: “$eventID”, “title”: “...”, “description”: “...”, “file”: “$PictureLink”, “locality”: “...”, “date”: $timestamp, “link”: “$url” }, {"event": "$eventID2", ...}, ... }
 
 ### Fuzzy search for an event. Only returns information shown in the single cards of the event overview.
 
@@ -53,7 +53,7 @@ GET api/event/list/search
 
 * search_string (required)
 
-Response { “event_list”: { “$eventID1”: {  “event”: “$eventID”, “title”: “...”, “description”: “...”, ... }, “$eventID2”: {...}, ... } }
+Response { {“event”: “$eventID”, “title”: “...”, “description”: “...”, ... }, {"event": "$eventID2", ...}, ... }
 
 ## Ticket Information
 
@@ -65,7 +65,19 @@ GET api/event/ticket/my
 
 * event_id (optional) -> only return ticket for one certain event
 
-Response { ”ticket_list”: { “$eventID1”: { “ticket_payment”: $paymentType, “code”: “$ticketCode”, “ticket_type”: “$ticketType” } } }
+Response { {"event": "$eventID", “ticket_payment”: $paymentType, “code”: “$ticketCode”, “ticket_type”: “$ticketType” }, {"event": "$eventID2", “ticket_payment”: $paymentType, “code”: “$ticketCode”, “ticket_type”: “$ticketType” } }
+
+
+### Check the validity of a ticket for a certain event
+
+GET api/event/ticket/validate
+
+**Parameters:**
+
+* event_id (required) -> event that the ticket is associated with
+* code (required) -> ticket code
+
+Response { "valid": true }
 
 ## Ticket Reservation
 
@@ -100,4 +112,4 @@ POST api/event/ticket/payment/purchase
 * ticket_history (required) -> ticket ID retrieved before from ticket reservation
 * payment_information (required) -> includes payment_type; contains data required to perform purchase; content depends on payment_type
 
-Response { ”ticket”: { “event”: “$eventID”, “ticket_payment”: $paymentType, “code”: “$ticketCode”, “ticket_type”: “$ticketType” } }
+Response { “event”: “$eventID”, “ticket_payment”: $paymentType, “code”: “$ticketCode”, “ticket_type”: “$ticketType” }
