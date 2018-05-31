@@ -41,7 +41,7 @@ GET api/event/list/[i:id]?
 
 * id (optional) -> only return event with the defined ID
 
-Response { { “event”: “$eventID”, “title”: “...”, “description”: “...”, “file”: “$PictureLink”, “locality”: “...”, “date”: $timestamp, “link”: “$url” }, {"event": "$eventID2", ...}, ... }
+Response [ { “event”: “$eventID”, “title”: “...”, “description”: “...”, “file”: “$PictureLink”, “locality”: “...”, “date”: $timestamp, “link”: “$url” }, {"event": "$eventID2", ...}, ... ]
 
 ### Get information events in the defined timeframe.
 
