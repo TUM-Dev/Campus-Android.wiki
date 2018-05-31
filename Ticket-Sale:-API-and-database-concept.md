@@ -35,15 +35,24 @@
 
 ### Get information for all events.
 
-GET api/event/list
+GET api/event/list/[i:id]?
 
 **Parameters:**
 
-* earliest (optional) -> only return events that happen at or after the specified timestamp
-* latest (optional) -> only return events that happen at or before the specified timestamp
 * id (optional) -> only return event with the defined ID
 
 Response { { “event”: “$eventID”, “title”: “...”, “description”: “...”, “file”: “$PictureLink”, “locality”: “...”, “date”: $timestamp, “link”: “$url” }, {"event": "$eventID2", ...}, ... }
+
+### Get information events in the defined timeframe.
+
+GET api/event/list/[i:earliest]/[i:latest]
+
+**Parameters:**
+
+* earliest (required) -> only return events that happen at or after the specified **timestamp**
+* latest (required) -> only return events that happen at or before the specified **timestamp**
+
+Response [ { “event”: “$eventID”, “title”: “...”, “description”: “...”, “file”: “$PictureLink”, “locality”: “...”, “date”: $timestamp, “link”: “$url” }, {"event": "$eventID2", ...}, ... ]
 
 ### Fuzzy search for an event. Only returns information shown in the single cards of the event overview.
 
@@ -53,7 +62,7 @@ GET api/event/list/search
 
 * search_string (required)
 
-Response { {“event”: “$eventID”, “title”: “...”, “description”: “...”, ... }, {"event": "$eventID2", ...}, ... }
+Response [ {“event”: “$eventID”, “title”: “...”, “description”: “...”, ... }, {"event": "$eventID2", ...}, ... ]
 
 ## Ticket Information
 
@@ -65,8 +74,17 @@ GET api/event/ticket/my
 
 * event_id (optional) -> only return ticket for one certain event
 
-Response { {"event": "$eventID", “ticket_payment”: $paymentType, “code”: “$ticketCode”, “ticket_type”: “$ticketType” }, {"event": "$eventID2", “ticket_payment”: $paymentType, “code”: “$ticketCode”, “ticket_type”: “$ticketType” } }
+Response [ {"event": "$eventID", “ticket_payment”: $paymentType, “code”: “$ticketCode”, “ticket_type”: “$ticketType” }, {"event": "$eventID2", “ticket_payment”: $paymentType, “code”: “$ticketCode”, “ticket_type”: “$ticketType” } ]
 
+### Get list of ticket types available for a certain event.
+
+GET api/event/ticket/types/[i:event]
+
+**Parameters:**
+
+* event (required) -> event ID that the ticket types should be associated with.
+
+Response [ { "ticket_type": $ticket_type1, "event": $eventID1, "price": $price1, "description": $description1 }, { "ticket_type": $ticket_type2, "event": $eventID2, "price": $price2, "description": $description2 } ]
 
 ### Check the validity of a ticket for a certain event
 
