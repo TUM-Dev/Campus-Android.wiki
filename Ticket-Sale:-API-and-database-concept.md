@@ -68,7 +68,7 @@ Response [ {“event”: “$eventID”, “title”: “...”, “description�
 
 ### 4. Get list of purchased tickets for a particular user. Return value for ticketList is null if no tickets have been purchased.
 
-GET api/event/ticket/my
+GET api/event/ticket/my/[i:user]/[i:event]?
 
 **Parameters:**
 
