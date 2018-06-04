@@ -33,7 +33,7 @@
 
 ## Event Information
 
-### Get information for all events.
+### 1. Get information for all events.
 
 GET api/event/list/[i:id]?
 
@@ -43,7 +43,7 @@ GET api/event/list/[i:id]?
 
 Response [ { “event”: “$eventID”, “title”: “...”, “description”: “...”, “file”: “$PictureLink”, “locality”: “...”, “date”: $timestamp, “link”: “$url” }, {"event": "$eventID2", ...}, ... ]
 
-### Get information events in the defined timeframe.
+### 2. Get information events in the defined timeframe.
 
 GET api/event/list/[i:earliest]/[i:latest]
 
@@ -54,9 +54,9 @@ GET api/event/list/[i:earliest]/[i:latest]
 
 Response [ { “event”: “$eventID”, “title”: “...”, “description”: “...”, “file”: “$PictureLink”, “locality”: “...”, “date”: $timestamp, “link”: “$url” }, {"event": "$eventID2", ...}, ... ]
 
-### Fuzzy search for an event. Only returns information shown in the single cards of the event overview.
+### 3. Fuzzy search for an event. Only returns information shown in the single cards of the event overview.
 
-GET api/event/list/search
+GET api/event/list/search/[*:search_string]
 
 **Parameters:**
 
@@ -66,7 +66,7 @@ Response [ {“event”: “$eventID”, “title”: “...”, “description�
 
 ## Ticket Information
 
-### Get list of purchased tickets for a particular user. Return value for ticketList is null if no tickets have been purchased.
+### 4. Get list of purchased tickets for a particular user. Return value for ticketList is null if no tickets have been purchased.
 
 GET api/event/ticket/my
 
@@ -76,7 +76,7 @@ GET api/event/ticket/my
 
 Response [ {"event": "$eventID", “ticket_payment”: $paymentType, “code”: “$ticketCode”, “ticket_type”: “$ticketType” }, {"event": "$eventID2", “ticket_payment”: $paymentType, “code”: “$ticketCode”, “ticket_type”: “$ticketType” } ]
 
-### Get list of ticket types available for a certain event.
+### 5. Get list of ticket types available for a certain event.
 
 GET api/event/ticket/types/[i:event]
 
@@ -86,20 +86,30 @@ GET api/event/ticket/types/[i:event]
 
 Response [ { "ticket_type": $ticket_type1, "event": $eventID1, "price": $price1, "description": $description1 }, { "ticket_type": $ticket_type2, "event": $eventID2, "price": $price2, "description": $description2 } ]
 
-### Check the validity of a ticket for a certain event
+### 6. Check the validity of a ticket for a certain event
 
-GET api/event/ticket/validate
+POST api/event/ticket/validate
 
 **Parameters:**
 
 * event_id (required) -> event that the ticket is associated with
 * code (required) -> ticket code
 
-Response { "valid": true }
+Response { "valid": true, "purchase": purchase_timestamp, "redemption": redemption_timestamp, "ticket_history": th_id }
+
+### 7. Redeem a ticket that has been validated before
+
+POST api/event/ticket/redeem
+
+**Parameters:**
+
+* ticket_history (required) -> ID of the ticket that should be redeemed
+
+Response { "success": true }
 
 ## Ticket Reservation
 
-### Reserve a ticket when user enters payment process. User will receive a ticket ID that they can use to perform the purchase later on.
+### 8. Reserve a ticket when user enters payment process. User will receive a ticket ID that they can use to perform the purchase later on.
 
 POST api/event/ticket/reserve
 
@@ -110,7 +120,7 @@ POST api/event/ticket/reserve
 
 Response { “ticket_history”: $ticketID }
 
-### Cancel a previous reservation.
+### 9. Cancel a previous reservation.
 
 POST api/event/ticket/reserve/cancel
 
@@ -121,7 +131,7 @@ POST api/event/ticket/reserve/cancel
 Response { “success”: true }
 
 ## Ticket Payment
-### Buy a ticket that was reserved beforehand.
+### 10. Buy a ticket that was reserved beforehand.
 
 POST api/event/ticket/payment/purchase
 
