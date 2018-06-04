@@ -78,7 +78,7 @@ Response [ {"event": "$eventID", “ticket_payment”: $paymentType, “code”:
 
 ### 5. Get list of ticket types available for a certain event.
 
-GET api/event/ticket/types/[i:event]
+GET api/event/ticket/type/[i:event]
 
 **Parameters:**
 
