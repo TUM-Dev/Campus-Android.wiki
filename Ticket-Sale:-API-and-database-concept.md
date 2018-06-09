@@ -95,7 +95,7 @@ POST api/event/ticket/validate
 * event_id (required) -> event that the ticket is associated with
 * code (required) -> ticket code
 
-Response { "valid": true, "purchase": purchase_timestamp, "redemption": redemption_timestamp, "ticket_history": th_id }
+Response { "valid": true, "purchase": purchase_timestamp, "redemption": redemption_timestamp, "ticket_history": th_id, "firstname": "John", "name": "Smith" }
 
 ### 7. Redeem a ticket that has been validated before
 
