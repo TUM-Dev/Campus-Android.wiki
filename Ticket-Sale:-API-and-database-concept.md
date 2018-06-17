@@ -133,11 +133,11 @@ Response { “success”: true }
 ## Ticket Payment
 ### 10. Buy a ticket that was reserved beforehand.
 
-POST api/event/ticket/payment/purchase
+POST api/event/ticket/payment/stripe/purchase
 
 **Parameters:**
 
 * ticket_history (required) -> ticket ID retrieved before from ticket reservation
-* payment_information (required) -> includes payment_type; contains data required to perform purchase; content depends on payment_type
+* token (required) -> contains token generated on client side from credit data
 
 Response { “event”: “$eventID”, “ticket_payment”: $paymentType, “code”: “$ticketCode”, “ticket_type”: “$ticketType” }
