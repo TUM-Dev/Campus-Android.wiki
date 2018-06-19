@@ -74,7 +74,7 @@ GET api/event/ticket/my/[i:user]/[i:event]?
 
 * event_id (optional) -> only return ticket for one certain event
 
-Response [ {"ticket_history": "$ticketID", "event": "$eventID", “ticket_payment”: $paymentType, “code”: “$ticketCode”, “ticket_type”: “$ticketType” }, {"ticket_history": "$ticketID", "event": "$eventID2", “ticket_payment”: $paymentType, “code”: “$ticketCode”, “ticket_type”: “$ticketType” } ]
+Response [ {"ticket_history": "$ticketID", "event": "$eventID", “code”: “$ticketCode”, “ticket_type”: “$ticketType” }, {"ticket_history": "$ticketID", "event": "$eventID2", “code”: “$ticketCode”, “ticket_type”: “$ticketType” } ]
 
 ### 5. Get list of ticket types available for a certain event.
 
@@ -140,4 +140,4 @@ POST api/event/ticket/payment/stripe/purchase
 * ticket_history (required) -> ticket ID retrieved before from ticket reservation
 * token (required) -> contains token generated on client side from credit data
 
-Response { "ticket_history": "$ticketID", “event”: “$eventID”, “ticket_payment”: $paymentType, “code”: “$ticketCode”, “ticket_type”: “$ticketType” }
+Response { "ticket_history": "$ticketID", “event”: “$eventID”, “code”: “$ticketCode”, “ticket_type”: “$ticketType” }
