@@ -4,8 +4,8 @@
 
 **Columns:**
 
-| event (INT/PK/AI) | file (INT/FK) | title (STRING) | description (STRING) | locality (STRING) | date (DATETIME) | link (STRING) |
-| --- | --- | --- | --- | --- | --- | --- |
+| event (INT/PK/AI) | file (INT/FK) | title (STRING) | description (STRING) | locality (STRING) | date (DATETIME) | duration (INT) | link (STRING) |
+| --- | --- | --- | --- | --- | --- | --- | --- |
 
 ### TBL2: ticket_type
 
@@ -41,7 +41,7 @@ GET api/event/list/[i:id]?
 
 * id (optional) -> only return event with the defined ID
 
-Response [ { “event”: “$eventID”, “title”: “...”, “description”: “...”, “file”: “$PictureLink”, “locality”: “...”, “date”: $timestamp, “link”: “$url” }, {"event": "$eventID2", ...}, ... ]
+Response: List<Event>
 
 ### 2. Get information events in the defined timeframe.
 
@@ -52,7 +52,7 @@ GET api/event/list/[i:earliest]/[i:latest]
 * earliest (required) -> only return events that happen at or after the specified **timestamp**
 * latest (required) -> only return events that happen at or before the specified **timestamp**
 
-Response [ { “event”: “$eventID”, “title”: “...”, “description”: “...”, “file”: “$PictureLink”, “locality”: “...”, “date”: $timestamp, “link”: “$url” }, {"event": "$eventID2", ...}, ... ]
+Response: Event
 
 ### 3. Fuzzy search for an event. Only returns information shown in the single cards of the event overview.
 
@@ -62,19 +62,19 @@ GET api/event/list/search/[*:search_string]
 
 * search_string (required)
 
-Response [ {“event”: “$eventID”, “title”: “...”, “description”: “...”, ... }, {"event": "$eventID2", ...}, ... ]
+Response: List<Event>
 
 ## Ticket Information
 
 ### 4. Get list of purchased tickets for a particular user. Return value for ticketList is null if no tickets have been purchased.
 
-GET api/event/ticket/my/[i:user]/[i:event]?
+POST api/event/ticket/my/?
 
 **Parameters:**
 
-* event_id (optional) -> only return ticket for one certain event
+none
 
-Response [ {"ticket_history": "$ticketID", "event": "$eventID", “code”: “$ticketCode”, “ticket_type”: “$ticketType” }, {"ticket_history": "$ticketID", "event": "$eventID2", “code”: “$ticketCode”, “ticket_type”: “$ticketType” } ]
+Response: List<Ticket>
 
 ### 5. Get list of ticket types available for a certain event.
 
@@ -84,7 +84,7 @@ GET api/event/ticket/type/[i:event]
 
 * event (required) -> event ID that the ticket types should be associated with.
 
-Response [ { "ticket_type": $ticket_type1, "event": $eventID1, "price": $price1, "description": $description1 }, { "ticket_type": $ticket_type2, "event": $eventID2, "price": $price2, "description": $description2 } ]
+Response: List<TicketType>
 
 ### 6. Check the validity of a ticket for a certain event
 
@@ -95,7 +95,12 @@ POST api/event/ticket/validate
 * event_id (required) -> event that the ticket is associated with
 * code (required) -> ticket code
 
-Response { "valid": true, "purchase": purchase_timestamp, "redemption": redemption_timestamp, "ticket_history": th_id, "firstname": "John", "name": "Smith" }
+Response ['valid'          => $valid,
+                'purchase'       => $data['purchase'],
+                'redemption'     => $data['redemption'],
+                'ticket_history' => $data['ticket_history'],
+                'firstname'      => $userdata['firstname'],
+                'name'           => $userdata['surname']]
 
 ### 7. Redeem a ticket that has been validated before
 
@@ -105,7 +110,7 @@ POST api/event/ticket/redeem
 
 * ticket_history (required) -> ID of the ticket that should be redeemed
 
-Response { "success": true }
+Response ['success' => true]
 
 ## Ticket Reservation
 
@@ -115,10 +120,9 @@ POST api/event/ticket/reserve
 
 **Parameters:**
 
-* member_id (required): ID of student
 * ticket_type (required): ID of ticket type (-> implies eventID)
 
-Response { “ticket_history”: $ticketID }
+Response [ “ticket_history” => $ticketID ]
 
 ### 9. Cancel a previous reservation.
 
@@ -137,7 +141,54 @@ POST api/event/ticket/payment/stripe/purchase
 
 **Parameters:**
 
+* customer_name (required) -> name of credit card holder
 * ticket_history (required) -> ticket ID retrieved before from ticket reservation
 * token (required) -> contains token generated on client side from credit data
 
-Response { "ticket_history": "$ticketID", “event”: “$eventID”, “code”: “$ticketCode”, “ticket_type”: “$ticketType” }
+Response: [
+            'event'          => $ticket_data['event'],
+            'ticket_history' => $ticket_data['ticket_history'],
+            'code'           => $ticket_data['code'],
+            'ticket_type'    => $ticket_data['ticket_type'],
+        ]
+
+### 11. Generate Stripe ephimeral key
+
+POST api/event/ticket/payment/stripe/ephemeralkey/?
+
+**Parameters:**
+
+* api_version (required) -> stripe api version from client
+
+Response: Stripe's Ephimeral Key Object
+
+### 12. Get Ticket Stats, i.e. contingent and number of old tickets for a certain event.
+
+GET api/event/ticket/status/[i:event]/?
+
+**Parameters:**
+
+* event (required): event to return the stats for
+
+Response: [
+    {
+        "ticket_type": "1",
+        "contingent": "200",
+        "sold": "3"
+    },
+    {
+        "ticket_type": "2",
+        "contingent": "100",
+        "sold": "0"
+    },
+    {
+        "ticket_type": "3",
+        "contingent": "500",
+        "sold": "0"
+    },
+    {
+        "ticket_type": "4",
+        "contingent": "200",
+        "sold": "0"
+    }
+]
