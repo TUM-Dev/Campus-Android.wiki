@@ -192,3 +192,33 @@ POST api/event/ticket/payment/stripe/ephemeralkey/?
 * api_version (required) -> stripe api version from client
 
 Response: Stripe's Ephimeral Key Object
+
+## Admin Functions
+
+POST api/event/ticket/sold/?
+
+**Parameters:**
+
+* event (required) -> event to return the ticket data for
+
+Response:
+[
+    {
+        "name": "Toni Wampe",
+        "lrz_id": "gr234we",
+        "ticket_type": "5",
+        "ticket_payment": null,
+        "created": "2018-07-08 15:15:21",
+        "purchase": "2018-07-08 15:17:21",
+        "redemption": "2018-07-12 15:15:21"
+    },
+    {
+        "name": "Max Mustermann",
+        "lrz_id": "gb123er",
+        "ticket_type": "5",
+        "ticket_payment": null,
+        "created": "2018-07-08 15:16:41",
+        "purchase": null,
+        "redemption": null
+    }
+]
