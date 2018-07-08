@@ -112,7 +112,7 @@ POST api/event/ticket/redeem
 
 Response ['success' => true]
 
-### 8. Get Ticket Stats, i.e. contingent and number of old tickets for a certain event.
+### 8. Get Ticket Stats, i.e. contingent and number of sold tickets for a certain event.
 
 GET api/event/ticket/status/[i:event]/?
 
