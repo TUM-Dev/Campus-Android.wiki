@@ -112,57 +112,7 @@ POST api/event/ticket/redeem
 
 Response ['success' => true]
 
-## Ticket Reservation
-
-### 8. Reserve a ticket when user enters payment process. User will receive a ticket ID that they can use to perform the purchase later on.
-
-POST api/event/ticket/reserve
-
-**Parameters:**
-
-* ticket_type (required): ID of ticket type (-> implies eventID)
-
-Response [ “ticket_history” => $ticketID ]
-
-### 9. Cancel a previous reservation.
-
-POST api/event/ticket/reserve/cancel
-
-**Parameters:**
-
-* ticket_history (required) -> ticket ID
-
-Response { “success”: true }
-
-## Ticket Payment
-### 10. Buy a ticket that was reserved beforehand.
-
-POST api/event/ticket/payment/stripe/purchase
-
-**Parameters:**
-
-* customer_name (required) -> name of credit card holder
-* ticket_history (required) -> ticket ID retrieved before from ticket reservation
-* token (required) -> contains token generated on client side from credit data
-
-Response: [
-            'event'          => $ticket_data['event'],
-            'ticket_history' => $ticket_data['ticket_history'],
-            'code'           => $ticket_data['code'],
-            'ticket_type'    => $ticket_data['ticket_type'],
-        ]
-
-### 11. Generate Stripe ephimeral key
-
-POST api/event/ticket/payment/stripe/ephemeralkey/?
-
-**Parameters:**
-
-* api_version (required) -> stripe api version from client
-
-Response: Stripe's Ephimeral Key Object
-
-### 12. Get Ticket Stats, i.e. contingent and number of old tickets for a certain event.
+### 8. Get Ticket Stats, i.e. contingent and number of old tickets for a certain event.
 
 GET api/event/ticket/status/[i:event]/?
 
@@ -192,3 +142,53 @@ Response: [
         "sold": "0"
     }
 ]
+
+## Ticket Reservation
+
+### 9. Reserve a ticket when user enters payment process. User will receive a ticket ID that they can use to perform the purchase later on.
+
+POST api/event/ticket/reserve
+
+**Parameters:**
+
+* ticket_type (required): ID of ticket type (-> implies eventID)
+
+Response [ “ticket_history” => $ticketID ]
+
+### 10. Cancel a previous reservation.
+
+POST api/event/ticket/reserve/cancel
+
+**Parameters:**
+
+* ticket_history (required) -> ticket ID
+
+Response { “success”: true }
+
+## Ticket Payment
+### 11. Buy a ticket that was reserved beforehand.
+
+POST api/event/ticket/payment/stripe/purchase
+
+**Parameters:**
+
+* customer_name (required) -> name of credit card holder
+* ticket_history (required) -> ticket ID retrieved before from ticket reservation
+* token (required) -> contains token generated on client side from credit data
+
+Response: [
+            'event'          => $ticket_data['event'],
+            'ticket_history' => $ticket_data['ticket_history'],
+            'code'           => $ticket_data['code'],
+            'ticket_type'    => $ticket_data['ticket_type'],
+        ]
+
+### 12. Generate Stripe ephimeral key
+
+POST api/event/ticket/payment/stripe/ephemeralkey/?
+
+**Parameters:**
+
+* api_version (required) -> stripe api version from client
+
+Response: Stripe's Ephimeral Key Object
