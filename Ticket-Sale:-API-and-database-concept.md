@@ -26,7 +26,7 @@
 **Columns:**
 
 | ticket_payment (INT/PK/AI) | name (STRING) | min_amount (DOUBLE) | max_amount (DOUBLE) | config (STRING) |
-| --- | --- | --- | --- |
+| --- | --- | --- | --- | --- |
 
 # API Endpoints
 1. [Event Information](https://github.com/TUM-Dev/Campus-Android/wiki/Ticket-Sale%3A-API-and-database-concept#event-information)
