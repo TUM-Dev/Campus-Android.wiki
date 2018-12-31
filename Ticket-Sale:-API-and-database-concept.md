@@ -4,7 +4,7 @@
 
 **Columns:**
 
-| event (INT/PK/AI) | file (INT/FK) | title (STRING) | description (STRING) | locality (STRING) | date (DATETIME) | duration (INT) | link (STRING) |
+| event (INT/PK/AI) (=event id) | file (INT/FK) | title (STRING) | description (STRING) | locality (STRING) | date (DATETIME) | duration (INT) | link (STRING) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 
 ### TBL2: ticket_type
@@ -18,7 +18,7 @@
 
 **Columns:**
 
-| ticket_history (INT/PK/AI) | member (INT/FK) | ticket_payment (INT/FK) | ticket_type (INT/FK) | purchase (TIMESTAMP) | redemption (TIMESTAMP) | created (TIMESTAMP/CT) | code (STRING) |
+| ticket_history (INT/PK/AI) (=ticket id) | member (INT/FK) | ticket_payment (INT/FK) | ticket_type (INT/FK) | purchase (TIMESTAMP) | redemption (TIMESTAMP) | created (TIMESTAMP/CT) | code (STRING) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 
 ### TBL4: ticket_payment
@@ -29,13 +29,17 @@
 | --- | --- | --- | --- |
 
 # API Endpoints
-
+1. [Event Information](https://github.com/TUM-Dev/Campus-Android/wiki/Ticket-Sale%3A-API-and-database-concept#event-information)
+2. [Ticket Information](https://github.com/TUM-Dev/Campus-Android/wiki/Ticket-Sale%3A-API-and-database-concept#ticket-information)
+3. [Ticket Reservation](https://github.com/TUM-Dev/Campus-Android/wiki/Ticket-Sale%3A-API-and-database-concept#ticket-reservation)
+4. [Ticket Payment](https://github.com/TUM-Dev/Campus-Android/wiki/Ticket-Sale%3A-API-and-database-concept#ticket-payment)
+5. [Admin Functions](https://github.com/TUM-Dev/Campus-Android/wiki/Ticket-Sale%3A-API-and-database-concept#admin-functions)
 
 ## Event Information
 
 ### 1. Get information for all events.
 
-GET api/event/list/[i:id]?
+```GET api/event/list/[i:id]?```
 
 **Parameters:**
 
@@ -45,7 +49,7 @@ Response: List<Event>
 
 ### 2. Get information events in the defined timeframe.
 
-GET api/event/list/[i:earliest]/[i:latest]
+```GET api/event/list/[i:earliest]/[i:latest]```
 
 **Parameters:**
 
@@ -56,7 +60,7 @@ Response: Event
 
 ### 3. Fuzzy search for an event. Only returns information shown in the single cards of the event overview.
 
-GET api/event/list/search/[*:search_string]
+```GET api/event/list/search/[*:search_string]```
 
 **Parameters:**
 
@@ -68,7 +72,7 @@ Response: List<Event>
 
 ### 4. Get list of purchased tickets for a particular user. Return value for ticketList is null if no tickets have been purchased.
 
-POST api/event/ticket/my/?
+```POST api/event/ticket/my/?```
 
 **Parameters:**
 
@@ -78,7 +82,7 @@ Response: List<Ticket>
 
 ### 5. Get list of ticket types available for a certain event.
 
-GET api/event/ticket/type/[i:event]
+```GET api/event/ticket/type/[i:event]```
 
 **Parameters:**
 
@@ -88,7 +92,7 @@ Response: List<TicketType>
 
 ### 6. Check the validity of a ticket for a certain event
 
-POST api/event/ticket/validate
+```POST api/event/ticket/validate```
 
 **Parameters:**
 
@@ -104,7 +108,7 @@ Response ['valid'          => $valid,
 
 ### 7. Redeem a ticket that has been validated before
 
-POST api/event/ticket/redeem
+```POST api/event/ticket/redeem```
 
 **Parameters:**
 
@@ -114,7 +118,7 @@ Response ['success' => true]
 
 ### 8. Get Ticket Stats, i.e. contingent and number of sold tickets for a certain event.
 
-GET api/event/ticket/status/[i:event]/?
+```GET api/event/ticket/status/[i:event]/?```
 
 **Parameters:**
 
@@ -147,7 +151,7 @@ Response: [
 
 ### 9. Reserve a ticket when user enters payment process. User will receive a ticket ID that they can use to perform the purchase later on.
 
-POST api/event/ticket/reserve
+```POST api/event/ticket/reserve```
 
 **Parameters:**
 
@@ -157,7 +161,7 @@ Response [ “ticket_history” => $ticketID ]
 
 ### 10. Cancel a previous reservation.
 
-POST api/event/ticket/reserve/cancel
+```POST api/event/ticket/reserve/cancel```
 
 **Parameters:**
 
@@ -168,7 +172,7 @@ Response { “success”: true }
 ## Ticket Payment
 ### 11. Buy a ticket that was reserved beforehand.
 
-POST api/event/ticket/payment/stripe/purchase
+```POST api/event/ticket/payment/stripe/purchase```
 
 **Parameters:**
 
@@ -185,7 +189,7 @@ Response: [
 
 ### 12. Generate Stripe ephimeral key
 
-POST api/event/ticket/payment/stripe/ephemeralkey/?
+```POST api/event/ticket/payment/stripe/ephemeralkey/?```
 
 **Parameters:**
 
@@ -195,7 +199,7 @@ Response: Stripe's Ephimeral Key Object
 
 ## Admin Functions
 
-POST api/event/ticket/sold/?
+```POST api/event/ticket/sold/?```
 
 **Parameters:**
 
