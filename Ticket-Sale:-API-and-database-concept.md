@@ -4,7 +4,7 @@
 
 **Columns:**
 
-| event (INT/PK/AI) (=event id) | file (INT/FK) | title (STRING) | description (STRING) | locality (STRING) | date (DATETIME) | duration (INT) | link (STRING) |
+| event (INT/PK/AI) (=event id) | file (INT/FK) | title (STRING) | description (STRING) | locality (STRING) | start (DATETIME) | end (DATETIME) | link (STRING) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 
 ### TBL2: ticket_type
@@ -25,7 +25,7 @@
 
 **Columns:**
 
-| ticket_payment (INT/PK/AI) | name (STRING) | min_amount (DOUBLE) | config (STRING) |
+| ticket_payment (INT/PK/AI) | name (STRING) | min_amount (DOUBLE) | max_amount (DOUBLE) | config (STRING) |
 | --- | --- | --- | --- |
 
 # API Endpoints
