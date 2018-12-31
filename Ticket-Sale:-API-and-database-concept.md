@@ -11,7 +11,7 @@
 
 **Columns:**
 
-| ticket_type (INT/PK/AI) | event (INT/FK) | price (DOUBLE) | contingent (INT) | description (STRING) |
+| ticket_type (INT/PK/AI) | event (INT/FK) | price (INT) | contingent (INT) | description (STRING) |
 | --- | --- | --- | --- | --- |
 
 ### TBL3: ticket_history
