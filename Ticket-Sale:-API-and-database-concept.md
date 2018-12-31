@@ -4,8 +4,8 @@
 
 **Columns:**
 
-| event (INT/PK/AI) (=event id) | file (INT/FK) | title (STRING) | description (STRING) | locality (STRING) | start (DATETIME) | end (DATETIME) | link (STRING) |
-| --- | --- | --- | --- | --- | --- | --- | --- |
+| event (INT/PK/AI) (=event id) | news INTEGER | kino INTEGER | file (INT/FK) | title (STRING) | description (STRING) | locality (STRING) | start (DATETIME) | end (DATETIME) | link (STRING) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 
 ### TBL2: ticket_type
 
