@@ -11,15 +11,15 @@
 
 **Columns:**
 
-| ticket_type (INT/PK/AI) | event (INT/FK) | price (INT) | contingent (INT) | description (STRING) |
-| --- | --- | --- | --- | --- |
+| ticket_type (INT/PK/AI) | event (INT/FK) | price (INT) | contingent (INT) | description (STRING) | ticket_payment (INT/FK) | 
+| --- | --- | --- | --- | --- | --- |
 
 ### TBL3: ticket_history
 
 **Columns:**
 
-| ticket_history (INT/PK/AI) (=ticket id) | member (INT/FK) | ticket_payment (INT/FK) | ticket_type (INT/FK) | purchase (TIMESTAMP) | redemption (TIMESTAMP) | created (TIMESTAMP/CT) | code (STRING) |
-| --- | --- | --- | --- | --- | --- | --- | --- |
+| ticket_history (INT/PK/AI) (=ticket id) | member (INT/FK) | ticket_type (INT/FK) | purchase (TIMESTAMP) | redemption (TIMESTAMP) | created (TIMESTAMP/CT) | code (STRING) |
+| --- | --- | --- | --- | --- | --- | --- |
 
 ### TBL4: ticket_payment
 
